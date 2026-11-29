@@ -49,3 +49,17 @@ colcon workspace
 - build/ : 컴파일 및 빌드 과정에서 생성되는 중간 파일
 - install/ : 빌드 및 설치된 실행 파일, 라이브러리, 설정 파일 등
 - log/ : 빌드 및 테스트 과정의 로그
+
+261122
+
+service 
+- 노드 간 요청과 응답을 기반으로 하는 통신방식, 즉각적
+- client-server 구조
+
+action
+- 장시간 작업을 위한 비동기 통신 방식
+- client-server
+goal, feedback, result
+- goal : 작업의 목표 전달
+- 피드백 ㅣ 작업 진행 상태
+- 리절트 ㅣ 작업 완료 후 최종 결과
