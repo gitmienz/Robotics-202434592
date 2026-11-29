@@ -1,17 +1,26 @@
 #define LIDAR_RX 16
 
-#define IN1 25
-#define IN2 26
-#define IN3 27
-#define IN4 14
-#define ENA 32
-#define ENB 33
+#define FR_IN1 26
+#define FR_IN2 25
+#define FL_IN1 19
+#define FL_IN2 27
+#define RR_IN1 23
+#define RR_IN2 12
+#define RL_IN1 0
+#define RL_IN2 15
 
-const uint16_t FRONT_THRESHOLD = 250; 
-const int TURN_PWM = 130;
+enum { FR, FL, RR, RL };
+
+const int motorIn1[4] = { FR_IN1, FL_IN1, RR_IN1, RL_IN1 };
+const int motorIn2[4] = { FR_IN2, FL_IN2, RR_IN2, RL_IN2 };
+const int motorDir[4] = { 1, 1, 1, 1 };
+
+const uint16_t FRONT_THRESHOLD = 250;
+const int MOVE_PWM = 150;
+const int TURN_PWM = 180;
 const float ROTATION_ANGLE = 30.0;
 const float BIG_ROTATION_ANGLE = 90.0;
-const float TURN_DEG_PER_SEC = 90.0;  
+const float TURN_DEG_PER_SEC = 90.0;
 
 enum State { MOVE, TURN };
 State state = MOVE;
@@ -33,13 +42,27 @@ uint16_t readUInt16(uint8_t low, uint8_t high) {
 }
 
 
+void driveMotor(int m, int speed) {
+    speed = constrain(speed * motorDir[m], -255, 255);
+
+    if (speed > 0) {
+        analogWrite(motorIn1[m], speed);
+        analogWrite(motorIn2[m], 0);
+    } else if (speed < 0) {
+        analogWrite(motorIn1[m], 0);
+        analogWrite(motorIn2[m], -speed);
+    } else {
+        analogWrite(motorIn1[m], 0);
+        analogWrite(motorIn2[m], 0);
+    }
+}
+
+
 void setMotor(int left, int right) {
-    digitalWrite(IN1, left >= 0 ? HIGH : LOW);
-    digitalWrite(IN2, left >= 0 ? LOW : HIGH);
-    digitalWrite(IN3, right >= 0 ? HIGH : LOW);
-    digitalWrite(IN4, right >= 0 ? LOW : HIGH);
-    analogWrite(ENA, abs(left));
-    analogWrite(ENB, abs(right));
+    driveMotor(FL, left);
+    driveMotor(RL, left);
+    driveMotor(FR, right);
+    driveMotor(RR, right);
 }
 
 
@@ -48,7 +71,6 @@ void stopMotor() {
 }
 
 
-// dir = 1 : 왼쪽, dir = -1 : 오른쪽
 void startTurn(int dir, float angleDeg) {
     state = TURN;
     turnStart = millis();
@@ -61,7 +83,7 @@ void updateTurn() {
     if (state == TURN && millis() - turnStart >= turnDuration) {
         stopMotor();
         state = MOVE;
-        waitFreshScan = true;   // 회전 중에 찍힌 스캔은 버리고 새 한 바퀴로 판단
+        waitFreshScan = true;
     }
 }
 
@@ -115,7 +137,6 @@ void decide() {
 }
 
 
-
 void onRevolution() {
     if (state == MOVE) {
         if (waitFreshScan) {
@@ -134,12 +155,10 @@ void setup() {
     Serial2.setRxBufferSize(1024);
     Serial2.begin(230400, SERIAL_8N1, LIDAR_RX, -1);
 
-    pinMode(IN1, OUTPUT);
-    pinMode(IN2, OUTPUT);
-    pinMode(IN3, OUTPUT);
-    pinMode(IN4, OUTPUT);
-    pinMode(ENA, OUTPUT);
-    pinMode(ENB, OUTPUT);
+    for (int m = 0; m < 4; m++) {
+        pinMode(motorIn1[m], OUTPUT);
+        pinMode(motorIn2[m], OUTPUT);
+    }
     stopMotor();
 }
 
