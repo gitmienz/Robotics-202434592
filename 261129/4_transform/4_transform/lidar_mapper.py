@@ -21,7 +21,35 @@ class LidarMapper(Node):
         self.points = []
 
     def scan_callback(self, msg: LaserScan):
-        ...
+        def scan_callback(self, msg: LaserScan):
+    source_frame = msg.header.frame_id if msg.header.frame_id else 'hello_laser'
+
+    for i, r in enumerate(msg.ranges):
+        if not math.isfinite(r) or r < msg.range_min or r > msg.range_max:
+            continue
+
+        angle = msg.angle_min + i * msg.angle_increment
+
+        point = PointStamped()
+        point.header.frame_id = source_frame
+        point.header.stamp = Time().to_msg()  # 또는 msg.header.stamp
+        point.point.x = float(r * math.cos(angle))
+        point.point.y = float(r * math.sin(angle))
+        point.point.z = 0.0
+
+        try:
+            transformed = self.tf_buffer.transform(
+                point,
+                'map',
+                timeout=rclpy.duration.Duration(seconds=0.1),
+            )
+            self.get_logger().info(
+                f"TF point[{i}]: x={transformed.point.x:.2f}, "
+                f"y={transformed.point.y:.2f}, z={transformed.point.z:.2f}"
+            )
+        except TransformException as ex:
+            self.get_logger().warn(f"TF 변환 실패 ({source_frame} -> map): {ex}")
+            break
 
         self.publish_markers()
 
