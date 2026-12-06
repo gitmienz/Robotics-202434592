@@ -1,0 +1,151 @@
+navigation2 (nav2)
+
+지도 위에서 장애물을 피해서 목적지까지 이동하는 자율주행 소프트웨어 패키지
+지도를 요구
+실시간 localization 필요
+정적/동적 장애물 인식/회피
+서버간의 action 통신/behavior tree로 작동
+
+action server
+-planner server : 전체 경로 계획
+-controller server : 속도 명령 계산
+-behavior server : 위기 탈출
+-BT navigation server : 전체 총괄
+
+
+Lifecycle Node 4가지 상태
+-unconfigured : 노드가 막 켜진 상태, 메모리에는 올라갔지만 대기중
+-inactive : 설정을 읽고 메모리를 할당 받음 아직 데이터를 주고받ㄴ지는 않음
+-activate : 네비게이션이 작동하는 상태, 겨로를 계산하고 로봇을 제어
+-finalized : 노드가 안전하게 종료되기 직전의 상태 사용하던 자원을 모두 반납
+
+costmap(비용지도) : 안전하게 경로를 계획할 수 있도록 주변환경정보를 저장한 2차원 격자지도
+-no_information(255): 알 수 없는 영역
+-lethal_obstacle(254) : 닿으면 무조건 충돌하는 영역
+-inscribed_inflated_obstacle(253) : 내접 장애물 영역, 크기를 고려했을때 부딪히는 구역
+-traversable.inflation area(1-252) : 장애물 주변으로 갈수록 점수가 높아지는 팽창 구역
+-free_space(0): 자유 이동 영역, 장애물이 전혀 없고 안전하게 최고 속도로 달릴수 있는 공간
+
+
+cost map의 layer
+- static layer (정적 레이어) : slam을 통해 미리 만들어둔 고정된 맵 기반
+- obstacle layer/voxel layer(장애물 레이어) : 센서 측정값 위치에 반영
+- inflation layer (팽창 레이어) :
+global costmap
+안전하게 경로를 계획할 수 있도록 주변 환경 정보를 2차원 격자 형태로 수치화한 지도
+
+ros2 param set /global_costmap/global_costmap robot_radius 0.01
+파라미터 바꾸는 명령어
+
+Planning
+
+global planner : 코스트 맵 기반으로
+
+dijkstra : 출발지로부터 모든 격자를 탐색
+-무조건 최적화된 해답 찾음
+-연산량 메모리가 많이 듦
+
+A* : dijkstra + heuristic
+-목적지 방향 위주로 우선 탐색
+-해당 노드까지 비용 + 목적지까지의 남은 거리
+-맨해튼/유클리드 거리 사용
+
+Action
+-이동명령 생성
+
+frontier exploration
+1. Frontier 후보 생성 :  free cell 주변의 unknown cell
+2. Frontier 후보 중 목표저 선택 : 거리, 예상 cost, 새롭게 탐색할 수 있는 영역
+3. 해당 목표로 global path생성
+4. local planner로 모터 제어하여 이동
+
+
+local planner/controller: 현재위치와 주변 환경을 고려하여 가까운 구간에서 움직임을 계산,제어하는 시스템 모듈
+
+-local costmap 기반으로 실시간 장애물 회피 경로 계획
+-global path를 따르기 위해 모터 제어
+-실시간성을 위해 빠른 주기로 계산(20hz)
+-알고리즘 DWA/DWB, TEB, MPPI
+
+local path : local planner/controller가 현재 움직임을 제어하기 위해 사용하는 가까운 구간의 경로
+
+local costmap : 로봇을 중심으로 하는 작은 사각형 형태의 지도
+-로봇 프레임 기준
+
+trajactory : 시간에 따른 로봇 움직임 경로
+
+Path
+look-ahead
+1. 로봇 위치 파악
+2. look-ahead point 설저이 거리기반 목표점 설정, 직선 거리가 아닌 경로거리
+3. look-ahead poin 좌표를 로봇 프레임으로 변환 : 로봇 좌표 원점으로 게산, 계산된 값은 로봇과의 앞뒤 거리
+4. 곡률 계산 k>0 왼 k<0 오  k=0 직진
+5. 바퀴 속도 계산, 전달	
+
+너무 긴 look-ahead distance : 경로에서 크게 벗어날 가능성, 급커브 구간에서 경로 안쪽을 가로지르는 현상
+너무 짧은 ' : 불안한 주행
+
+single look-ahead 문제점
+해결책 : 거리 단축, 방향 검사
+
+dwb : 현재위치에서 특정 시간 동안 갈 수 있는 모든 경로 비교
+teb : 고무줄 처럼 로봇, 웨이포인트 연결, 장애물이 고무줄을 밀어내면 최적경로, 연산량 많음 <- 비선형 연산
+mppi : 에측 제어 + 확률적 시뮬레이션, 수많은 가상 시나리오들을 시뮬레이션, 점수 상위권 시나리오 가중 평균 -> 모터제어, gpu, cpu 멀티스레딩을 극한으로 끌어올림
+
+mppi critic
+- constraintCritic : 물리적 한계 감시
+- costCritic : Costmap 기준 안전도 감시
+- GoalCirtic : 최종 목적지까지의 거리감시
+- Goalanglecritic :  최종 목적지 도착 시 로복 yaw rkreh rkatl
+- PathAlignCritic : Global Path 와 일치 정도 감시
+- Pathfollowcritic :GlobalPath와 거리 감시
+- PathAnglecritic: Global Path 의 waypoint 방향 감시
+- preferForwardCritic: 전진 선호 유도 (0으로 하면 후진만 함)
+
+
+Decision Making: Finite State Machin(FSM)
+- 그래프 구조
+- state&transition(상태, 전이)
+- 동작 프로세스가 단순하고 순차적인 경우
+- 상태의 개수가 적고, 서로 복잡하게 얽힐 일이 없는 경우
+- 상태와 조건/전이가 늘어날수록 복잡도가기하급수적으로 증가
+
+Behavior Tree
+- 트리구조
+- node로 구성
+- 복잡한 경우
+- 조건에 따라 동작을 유연하게 선택 및 실행
+- 노드의 추가 변경이 기존 로직에 미치는 영향이 적음
+- 복잡한 행동과 예외 상황을 구조적으로 관리 가능
+
+실행노드 -> 리프노드, task/action, condition
+제어노드 
+-composite: 
+	selector
+	sequence
+	parallel - 순서 의미없이 전부 실행, s: 성공 수 f: 실패 수, 
+decorator: inverter, loop, repeater, succeeder, faile 
+
+fallback
+
+reactive Fallback : 하나라도 성공한 경우 s  전부 실패시 f 하나라도 실행인 경우 r, 매 tick마다 모든 child 다시 실행, 평가
+
+reactive sequence : 왼쪽에서 오른쪽 실행 
+
+pipeline sequence(running 만나도 계속 실행) 
+-camera input s -> detection r -> action -
+-camera input r -> detection s -> acton s
+
+recovery node
+- children 2개로 제한
+child 1 주행동
+child 2 실패 시 해결할 회복 행동
+
+round robin
+일반 selector/sequence와 유사
+다음 틱에서 running child 부터 검사
+
+
+
+Project 2 
+회복행동이 더 잘되도록 behavior tree 수정
