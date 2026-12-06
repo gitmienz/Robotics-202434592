@@ -1,0 +1,21 @@
+[2.219s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/5_slam': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/5_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/5_slam build --build-base /home/edu43/robot_navigation/colcon_ws/build/5_slam/build install --record /home/edu43/robot_navigation/colcon_ws/build/5_slam/install.log --install-scripts $base/lib/5_slam --single-version-externally-managed install_data
+[2.414s] running egg_info
+[2.426s] writing ../../build/5_slam/5_slam.egg-info/PKG-INFO
+[2.427s] writing dependency_links to ../../build/5_slam/5_slam.egg-info/dependency_links.txt
+[2.427s] writing entry points to ../../build/5_slam/5_slam.egg-info/entry_points.txt
+[2.427s] writing requirements to ../../build/5_slam/5_slam.egg-info/requires.txt
+[2.427s] writing top-level names to ../../build/5_slam/5_slam.egg-info/top_level.txt
+[2.451s] reading manifest file '../../build/5_slam/5_slam.egg-info/SOURCES.txt'
+[2.452s] writing manifest file '../../build/5_slam/5_slam.egg-info/SOURCES.txt'
+[2.452s] running build
+[2.452s] running build_py
+[2.452s] running install
+[2.457s] running install_lib
+[2.469s] running install_data
+[2.469s] running install_egg_info
+[2.483s] removing '/home/edu43/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam-0.0.0-py3.12.egg-info' (and everything under it)
+[2.483s] Copying ../../build/5_slam/5_slam.egg-info to /home/edu43/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam-0.0.0-py3.12.egg-info
+[2.483s] running install_scripts
+[2.567s] Installing random_motion script to /home/edu43/robot_navigation/colcon_ws/install/5_slam/lib/5_slam
+[2.567s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/5_slam/install.log'
+[2.588s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/5_slam' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/5_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/5_slam build --build-base /home/edu43/robot_navigation/colcon_ws/build/5_slam/build install --record /home/edu43/robot_navigation/colcon_ws/build/5_slam/install.log --install-scripts $base/lib/5_slam --single-version-externally-managed install_data

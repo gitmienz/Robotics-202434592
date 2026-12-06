@@ -1,0 +1,50 @@
+[0.828s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/3_lidar': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data
+[1.004s] running egg_info
+[1.004s] creating ../build/3_lidar/3_lidar.egg-info
+[1.016s] writing ../build/3_lidar/3_lidar.egg-info/PKG-INFO
+[1.016s] writing dependency_links to ../build/3_lidar/3_lidar.egg-info/dependency_links.txt
+[1.016s] writing entry points to ../build/3_lidar/3_lidar.egg-info/entry_points.txt
+[1.016s] writing requirements to ../build/3_lidar/3_lidar.egg-info/requires.txt
+[1.016s] writing top-level names to ../build/3_lidar/3_lidar.egg-info/top_level.txt
+[1.016s] writing manifest file '../build/3_lidar/3_lidar.egg-info/SOURCES.txt'
+[1.040s] reading manifest file '../build/3_lidar/3_lidar.egg-info/SOURCES.txt'
+[1.040s] writing manifest file '../build/3_lidar/3_lidar.egg-info/SOURCES.txt'
+[1.041s] running build
+[1.041s] running build_py
+[1.041s] creating /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build
+[1.041s] creating /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib
+[1.041s] creating /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[1.041s] copying 3_lidar/__init__.py -> /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[1.041s] copying 3_lidar/simple_escape.py -> /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[1.041s] copying 3_lidar/simple_yaw_oa.py -> /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[1.041s] copying 3_lidar/simple_oa.py -> /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar
+[1.041s] running install
+[1.045s] running install_lib
+[1.057s] creating /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[1.057s] copying /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar/__init__.py -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[1.057s] copying /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar/simple_escape.py -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[1.057s] copying /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar/simple_yaw_oa.py -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[1.058s] copying /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build/lib/3_lidar/simple_oa.py -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar
+[1.058s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/__init__.py to __init__.cpython-312.pyc
+[1.058s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_escape.py to simple_escape.cpython-312.pyc
+[1.059s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_yaw_oa.py to simple_yaw_oa.cpython-312.pyc
+[1.059s]   File "/home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_yaw_oa.py", line 12
+[1.059s]     enum { FR, FL, RR, RL };
+[1.059s]          ^
+[1.059s] SyntaxError: invalid syntax
+[1.059s] 
+[1.059s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_oa.py to simple_oa.cpython-312.pyc
+[1.059s] running install_data
+[1.060s] creating /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/share/ament_index
+[1.060s] creating /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/share/ament_index/resource_index
+[1.060s] creating /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/share/ament_index/resource_index/packages
+[1.060s] copying resource/3_lidar -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/share/ament_index/resource_index/packages
+[1.060s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/share/3_lidar
+[1.060s] running install_egg_info
+[1.073s] Copying ../build/3_lidar/3_lidar.egg-info to /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar-0.0.0-py3.12.egg-info
+[1.073s] running install_scripts
+[1.158s] Installing simple_escape script to /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/3_lidar
+[1.159s] Installing simple_oa script to /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/3_lidar
+[1.159s] Installing simple_yaw script to /home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/3_lidar
+[1.159s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/install.log'
+[1.178s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/3_lidar' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/3_lidar build --build-base /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/build install --record /home/edu43/robot_navigation/colcon_ws/src/build/3_lidar/install.log --install-scripts $base/lib/3_lidar --single-version-externally-managed install_data

@@ -1,0 +1,24 @@
+[1.854s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/9_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/9_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/9_navigation build --build-base /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build install --record /home/edu43/robot_navigation/colcon_ws/build/9_navigation/install.log --install-scripts $base/lib/9_navigation --single-version-externally-managed install_data
+[2.048s] running egg_info
+[2.048s] creating ../../build/9_navigation/9_custom_config.egg-info
+[2.060s] writing ../../build/9_navigation/9_custom_config.egg-info/PKG-INFO
+[2.061s] writing dependency_links to ../../build/9_navigation/9_custom_config.egg-info/dependency_links.txt
+[2.061s] writing requirements to ../../build/9_navigation/9_custom_config.egg-info/requires.txt
+[2.061s] writing top-level names to ../../build/9_navigation/9_custom_config.egg-info/top_level.txt
+[2.061s] writing manifest file '../../build/9_navigation/9_custom_config.egg-info/SOURCES.txt'
+[2.089s] reading manifest file '../../build/9_navigation/9_custom_config.egg-info/SOURCES.txt'
+[2.089s] writing manifest file '../../build/9_navigation/9_custom_config.egg-info/SOURCES.txt'
+[2.089s] running build
+[2.090s] running build_py
+[2.090s] creating /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build
+[2.090s] creating /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build/lib
+[2.090s] creating /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build/lib/9_navigation
+[2.090s] copying 9_navigation/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build/lib/9_navigation
+[2.090s] running install
+[2.096s] running install_lib
+[2.108s] creating /home/edu43/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages/9_navigation
+[2.108s] copying /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build/lib/9_navigation/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages/9_navigation
+[2.109s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages/9_navigation/__init__.py to __init__.cpython-312.pyc
+[2.109s] running install_data
+[2.109s] error: can't copy 'resource/9_custom_config': doesn't exist or not a regular file
+[2.123s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/9_navigation' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/9_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/9_navigation build --build-base /home/edu43/robot_navigation/colcon_ws/build/9_navigation/build install --record /home/edu43/robot_navigation/colcon_ws/build/9_navigation/install.log --install-scripts $base/lib/9_navigation --single-version-externally-managed install_data

@@ -1,0 +1,26 @@
+running egg_info
+writing ../../build/1_pubsub/1_pubsub.egg-info/PKG-INFO
+writing dependency_links to ../../build/1_pubsub/1_pubsub.egg-info/dependency_links.txt
+writing entry points to ../../build/1_pubsub/1_pubsub.egg-info/entry_points.txt
+writing requirements to ../../build/1_pubsub/1_pubsub.egg-info/requires.txt
+writing top-level names to ../../build/1_pubsub/1_pubsub.egg-info/top_level.txt
+reading manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+writing manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+running build
+running build_py
+copying 1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub
+copying 1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub
+running install
+running install_lib
+copying /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+copying /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+byte-compiling /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/listener.py to listener.cpython-312.pyc
+byte-compiling /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/talker.py to talker.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/1_pubsub/1_pubsub.egg-info to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info
+running install_scripts
+Installing listener script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+Installing talker script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log'

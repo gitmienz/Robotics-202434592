@@ -1,0 +1,19 @@
+[1.693s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/6_gazebo': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/6_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/6_gazebo build --build-base /home/edu43/robot_navigation/colcon_ws/build/6_gazebo/build install --record /home/edu43/robot_navigation/colcon_ws/build/6_gazebo/install.log --install-scripts $base/lib/6_gazebo --single-version-externally-managed install_data
+[1.958s] running egg_info
+[1.973s] writing ../../build/6_gazebo/6_gazebo.egg-info/PKG-INFO
+[1.973s] writing dependency_links to ../../build/6_gazebo/6_gazebo.egg-info/dependency_links.txt
+[1.973s] writing requirements to ../../build/6_gazebo/6_gazebo.egg-info/requires.txt
+[1.973s] writing top-level names to ../../build/6_gazebo/6_gazebo.egg-info/top_level.txt
+[2.000s] reading manifest file '../../build/6_gazebo/6_gazebo.egg-info/SOURCES.txt'
+[2.000s] writing manifest file '../../build/6_gazebo/6_gazebo.egg-info/SOURCES.txt'
+[2.001s] running build
+[2.001s] running build_py
+[2.001s] running install
+[2.006s] running install_lib
+[2.019s] running install_data
+[2.019s] running install_egg_info
+[2.035s] removing '/home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages/6_gazebo-0.0.0-py3.12.egg-info' (and everything under it)
+[2.035s] Copying ../../build/6_gazebo/6_gazebo.egg-info to /home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages/6_gazebo-0.0.0-py3.12.egg-info
+[2.036s] running install_scripts
+[2.129s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/6_gazebo/install.log'
+[2.149s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/6_gazebo' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/6_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/6_gazebo build --build-base /home/edu43/robot_navigation/colcon_ws/build/6_gazebo/build install --record /home/edu43/robot_navigation/colcon_ws/build/6_gazebo/install.log --install-scripts $base/lib/6_gazebo --single-version-externally-managed install_data

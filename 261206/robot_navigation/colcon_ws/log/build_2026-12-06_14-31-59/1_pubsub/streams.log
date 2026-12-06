@@ -1,0 +1,22 @@
+[1.752s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[2.034s] running egg_info
+[2.061s] writing ../../build/1_pubsub/1_pubsub.egg-info/PKG-INFO
+[2.061s] writing dependency_links to ../../build/1_pubsub/1_pubsub.egg-info/dependency_links.txt
+[2.061s] writing entry points to ../../build/1_pubsub/1_pubsub.egg-info/entry_points.txt
+[2.061s] writing requirements to ../../build/1_pubsub/1_pubsub.egg-info/requires.txt
+[2.061s] writing top-level names to ../../build/1_pubsub/1_pubsub.egg-info/top_level.txt
+[2.108s] reading manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[2.108s] writing manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[2.108s] running build
+[2.108s] running build_py
+[2.109s] running install
+[2.114s] running install_lib
+[2.126s] running install_data
+[2.126s] running install_egg_info
+[2.139s] removing '/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info' (and everything under it)
+[2.139s] Copying ../../build/1_pubsub/1_pubsub.egg-info to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info
+[2.140s] running install_scripts
+[2.224s] Installing listener script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+[2.224s] Installing processor script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+[2.224s] Installing talker script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+[2.224s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log'
