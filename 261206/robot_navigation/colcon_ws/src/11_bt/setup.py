@@ -1,4 +1,5 @@
 from setuptools import find_packages, setup
+from glob import glob
 
 package_name = '11_bt'
 
@@ -10,6 +11,14 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch',
+            glob('launch/*.launch.py')),
+        ('share/' + package_name + '/config',
+            glob('config/*.yaml')),
+        ('share/' + package_name + '/behavior_trees/original',
+            glob('behavior_trees/original/*.xml')),
+        ('share/' + package_name + '/behavior_trees/edit',
+            glob('behavior_trees/edit/*.xml')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

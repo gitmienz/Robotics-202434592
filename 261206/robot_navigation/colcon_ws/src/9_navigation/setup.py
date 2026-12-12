@@ -14,6 +14,8 @@ setup(
             glob('launch/*.launch.py')),
         ('share/' + package_name + '/config',
             glob('config/*.yaml')),
+        ('share/' + package_name + '/worlds',
+            glob('worlds/*.world')),
         ('share/' + package_name + '/models/turtlebot3_burger',
             glob('models/turtlebot3_burger/*')),
     ],
