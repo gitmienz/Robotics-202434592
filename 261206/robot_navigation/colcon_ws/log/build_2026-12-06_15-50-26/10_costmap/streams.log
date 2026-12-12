@@ -1,0 +1,36 @@
+[2.233s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/10_costmap': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/10_costmap/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/10_costmap build --build-base /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build install --record /home/edu43/robot_navigation/colcon_ws/build/10_costmap/install.log --install-scripts $base/lib/10_costmap --single-version-externally-managed install_data
+[2.423s] running egg_info
+[2.423s] creating ../../build/10_costmap/10_costmap.egg-info
+[2.435s] writing ../../build/10_costmap/10_costmap.egg-info/PKG-INFO
+[2.435s] writing dependency_links to ../../build/10_costmap/10_costmap.egg-info/dependency_links.txt
+[2.435s] writing requirements to ../../build/10_costmap/10_costmap.egg-info/requires.txt
+[2.435s] writing top-level names to ../../build/10_costmap/10_costmap.egg-info/top_level.txt
+[2.436s] writing manifest file '../../build/10_costmap/10_costmap.egg-info/SOURCES.txt'
+[2.461s] reading manifest file '../../build/10_costmap/10_costmap.egg-info/SOURCES.txt'
+[2.461s] writing manifest file '../../build/10_costmap/10_costmap.egg-info/SOURCES.txt'
+[2.462s] running build
+[2.462s] running build_py
+[2.462s] creating /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build
+[2.462s] creating /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build/lib
+[2.462s] creating /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build/lib/10_costmap
+[2.462s] copying 10_costmap/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build/lib/10_costmap
+[2.462s] running install
+[2.467s] running install_lib
+[2.480s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages/10_costmap
+[2.480s] copying /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build/lib/10_costmap/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages/10_costmap
+[2.481s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages/10_costmap/__init__.py to __init__.cpython-312.pyc
+[2.481s] running install_data
+[2.481s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/ament_index
+[2.481s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index
+[2.482s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index/packages
+[2.482s] copying resource/10_costmap -> /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index/packages
+[2.482s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap
+[2.482s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/launch
+[2.482s] copying launch/nav_bringup_costmap.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/launch
+[2.482s] creating /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/config
+[2.482s] copying config/nav2_params.yaml -> /home/edu43/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/config
+[2.482s] running install_egg_info
+[2.494s] Copying ../../build/10_costmap/10_costmap.egg-info to /home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages/10_costmap-0.0.0-py3.12.egg-info
+[2.495s] running install_scripts
+[2.580s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/10_costmap/install.log'
+[2.600s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/10_costmap' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/10_costmap/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/10_costmap build --build-base /home/edu43/robot_navigation/colcon_ws/build/10_costmap/build install --record /home/edu43/robot_navigation/colcon_ws/build/10_costmap/install.log --install-scripts $base/lib/10_costmap --single-version-externally-managed install_data

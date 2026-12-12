@@ -1,0 +1,5 @@
+  File "/home/edu43/robot_navigation/colcon_ws/src/install/3_lidar/lib/python3.12/site-packages/3_lidar/simple_yaw_oa.py", line 12
+    enum { FR, FL, RR, RL };
+         ^
+SyntaxError: invalid syntax
+
