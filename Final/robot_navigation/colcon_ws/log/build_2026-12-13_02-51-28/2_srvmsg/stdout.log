@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating 2_srvmsg.egg-info
+writing 2_srvmsg.egg-info/PKG-INFO
+writing dependency_links to 2_srvmsg.egg-info/dependency_links.txt
+writing entry points to 2_srvmsg.egg-info/entry_points.txt
+writing requirements to 2_srvmsg.egg-info/requires.txt
+writing top-level names to 2_srvmsg.egg-info/top_level.txt
+writing manifest file '2_srvmsg.egg-info/SOURCES.txt'
+reading manifest file '2_srvmsg.egg-info/SOURCES.txt'
+writing manifest file '2_srvmsg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2-srvmsg.egg-link (link to .)
+Installing add_ints_client script to /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing add_ints_server script to /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing move_robot_client script to /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing move_robot_server script to /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+
+Installed /home/mienz/robot_navigation/colcon_ws/build/2_srvmsg
+running symlink_data
+creating /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index
+creating /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index
+creating /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/2_srvmsg/resource/2_srvmsg -> /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/2_srvmsg/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/2_srvmsg/share/2_srvmsg

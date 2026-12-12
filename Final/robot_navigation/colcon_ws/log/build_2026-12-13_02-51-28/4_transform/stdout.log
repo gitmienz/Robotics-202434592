@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating 4_transform.egg-info
+writing 4_transform.egg-info/PKG-INFO
+writing dependency_links to 4_transform.egg-info/dependency_links.txt
+writing entry points to 4_transform.egg-info/entry_points.txt
+writing requirements to 4_transform.egg-info/requires.txt
+writing top-level names to 4_transform.egg-info/top_level.txt
+writing manifest file '4_transform.egg-info/SOURCES.txt'
+reading manifest file '4_transform.egg-info/SOURCES.txt'
+writing manifest file '4_transform.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4-transform.egg-link (link to .)
+Installing lidar_mappper script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+Installing tf_dynamic script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+Installing tf_listener script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+Installing tf_static script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+
+Installed /home/mienz/robot_navigation/colcon_ws/build/4_transform
+running symlink_data
+creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index
+creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index
+creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/4_transform/resource/4_transform -> /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/4_transform/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/4_transform

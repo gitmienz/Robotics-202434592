@@ -1,0 +1,26 @@
+[1.675s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/10_costmap': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/10_costmap/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/10_costmap/build --no-deps symlink_data
+[2.076s] running develop
+[2.265s] running egg_info
+[2.266s] creating 10_costmap.egg-info
+[2.283s] writing 10_costmap.egg-info/PKG-INFO
+[2.283s] writing dependency_links to 10_costmap.egg-info/dependency_links.txt
+[2.283s] writing requirements to 10_costmap.egg-info/requires.txt
+[2.283s] writing top-level names to 10_costmap.egg-info/top_level.txt
+[2.285s] writing manifest file '10_costmap.egg-info/SOURCES.txt'
+[2.333s] reading manifest file '10_costmap.egg-info/SOURCES.txt'
+[2.334s] writing manifest file '10_costmap.egg-info/SOURCES.txt'
+[2.357s] running build_ext
+[2.360s] Creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages/10-costmap.egg-link (link to .)
+[2.360s] 
+[2.360s] Installed /home/mienz/robot_navigation/colcon_ws/build/10_costmap
+[2.360s] running symlink_data
+[2.361s] creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/ament_index
+[2.361s] creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index
+[2.361s] creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index/packages
+[2.361s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/10_costmap/resource/10_costmap -> /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/ament_index/resource_index/packages
+[2.361s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/10_costmap/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap
+[2.365s] creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/launch
+[2.365s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/10_costmap/launch/nav_bringup_costmap.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/launch
+[2.365s] creating /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/config
+[2.365s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/10_costmap/config/nav2_params.yaml -> /home/mienz/robot_navigation/colcon_ws/install/10_costmap/share/10_costmap/config
+[2.393s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/10_costmap' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/10_costmap/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/10_costmap/build --no-deps symlink_data

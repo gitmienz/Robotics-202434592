@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating 6_gazebo.egg-info
+writing 6_gazebo.egg-info/PKG-INFO
+writing dependency_links to 6_gazebo.egg-info/dependency_links.txt
+writing requirements to 6_gazebo.egg-info/requires.txt
+writing top-level names to 6_gazebo.egg-info/top_level.txt
+writing manifest file '6_gazebo.egg-info/SOURCES.txt'
+reading manifest file '6_gazebo.egg-info/SOURCES.txt'
+writing manifest file '6_gazebo.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages/6-gazebo.egg-link (link to .)
+
+Installed /home/mienz/robot_navigation/colcon_ws/build/6_gazebo
+running symlink_data
+creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/ament_index
+creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/ament_index/resource_index
+creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/6_gazebo/resource/6_gazebo -> /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/6_gazebo/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/6_gazebo
+creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/6_gazebo/launch
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/6_gazebo/launch/my_world.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/6_gazebo/launch
+creating /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/6_gazebo/worlds
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/6_gazebo/worlds/custom_world.world -> /home/mienz/robot_navigation/colcon_ws/install/6_gazebo/share/6_gazebo/worlds

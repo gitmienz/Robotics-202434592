@@ -1,0 +1,35 @@
+[1.036s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/8_custom_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/8_custom_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/build --no-deps symlink_data
+[1.331s] running develop
+[1.524s] running egg_info
+[1.524s] creating 8_custom_config.egg-info
+[1.542s] writing 8_custom_config.egg-info/PKG-INFO
+[1.543s] writing dependency_links to 8_custom_config.egg-info/dependency_links.txt
+[1.543s] writing requirements to 8_custom_config.egg-info/requires.txt
+[1.543s] writing top-level names to 8_custom_config.egg-info/top_level.txt
+[1.543s] writing manifest file '8_custom_config.egg-info/SOURCES.txt'
+[1.579s] reading manifest file '8_custom_config.egg-info/SOURCES.txt'
+[1.580s] writing manifest file '8_custom_config.egg-info/SOURCES.txt'
+[1.599s] running build_ext
+[1.599s] Creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8-custom-config.egg-link (link to .)
+[1.600s] 
+[1.600s] Installed /home/mienz/robot_navigation/colcon_ws/build/8_custom_config
+[1.601s] running symlink_data
+[1.601s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index
+[1.601s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index
+[1.601s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index/packages
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/resource/8_custom_config -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index/packages
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config
+[1.602s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/launch/online_async_custom.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/launch/my_world_edit.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/launch/custom_slam.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/launch/spawn_my_burger.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[1.602s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/config/mapper_params_online_async.yaml -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/config/turtlebot3_burger_bridge.yaml -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[1.602s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models
+[1.602s] creating /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/models/turtlebot3_burger/model-1_4.sdf -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/models/turtlebot3_burger/model.config -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[1.602s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/models/turtlebot3_burger/model.sdf -> /home/mienz/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[1.626s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/8_custom_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/8_custom_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/8_custom_config/build --no-deps symlink_data

@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+2_srvmsg/__init__.py
+2_srvmsg/add_ints_client.py
+2_srvmsg/add_ints_server.py
+2_srvmsg/move_robot_client.py
+2_srvmsg/move_robot_server.py
+2_srvmsg.egg-info/PKG-INFO
+2_srvmsg.egg-info/SOURCES.txt
+2_srvmsg.egg-info/dependency_links.txt
+2_srvmsg.egg-info/entry_points.txt
+2_srvmsg.egg-info/requires.txt
+2_srvmsg.egg-info/top_level.txt
+2_srvmsg.egg-info/zip-safe
+resource/2_srvmsg

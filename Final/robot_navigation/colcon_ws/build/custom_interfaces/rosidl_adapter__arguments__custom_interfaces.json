@@ -1,0 +1,9 @@
+{
+  "package_name": "custom_interfaces",
+  "non_idl_tuples": [
+    "/home/mienz/robot_navigation/colcon_ws/src/custom_interfaces:msg/Num.msg",
+    "/home/mienz/robot_navigation/colcon_ws/src/custom_interfaces:srv/AddTwoInts.srv",
+    "/home/mienz/robot_navigation/colcon_ws/src/custom_interfaces:msg/RobotPose.msg",
+    "/home/mienz/robot_navigation/colcon_ws/src/custom_interfaces:srv/MoveRobot.srv"
+  ]
+}

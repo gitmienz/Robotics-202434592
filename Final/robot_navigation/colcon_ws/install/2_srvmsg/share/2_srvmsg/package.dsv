@@ -1,0 +1,9 @@
+source;share/2_srvmsg/hook/pythonpath.ps1
+source;share/2_srvmsg/hook/pythonpath.dsv
+source;share/2_srvmsg/hook/pythonpath.sh
+source;share/2_srvmsg/hook/ament_prefix_path.ps1
+source;share/2_srvmsg/hook/ament_prefix_path.dsv
+source;share/2_srvmsg/hook/ament_prefix_path.sh
+source;../../build/2_srvmsg/share/2_srvmsg/hook/pythonpath_develop.ps1
+source;../../build/2_srvmsg/share/2_srvmsg/hook/pythonpath_develop.dsv
+source;../../build/2_srvmsg/share/2_srvmsg/hook/pythonpath_develop.sh

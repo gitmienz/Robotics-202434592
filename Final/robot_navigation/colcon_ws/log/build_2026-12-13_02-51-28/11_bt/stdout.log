@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating 11_bt.egg-info
+writing 11_bt.egg-info/PKG-INFO
+writing dependency_links to 11_bt.egg-info/dependency_links.txt
+writing requirements to 11_bt.egg-info/requires.txt
+writing top-level names to 11_bt.egg-info/top_level.txt
+writing manifest file '11_bt.egg-info/SOURCES.txt'
+reading manifest file '11_bt.egg-info/SOURCES.txt'
+writing manifest file '11_bt.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11-bt.egg-link (link to .)
+
+Installed /home/mienz/robot_navigation/colcon_ws/build/11_bt
+running symlink_data
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/resource/11_bt -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/launch/nav_bringup_bt.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/config/nav2_params.yaml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/nav2_tree_nodes.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/navigate_to_pose_w_replanning_and_recovery.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/navigate_through_poses_w_replanning_and_recovery.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav2_tree_nodes.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav_to.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav_thru.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit

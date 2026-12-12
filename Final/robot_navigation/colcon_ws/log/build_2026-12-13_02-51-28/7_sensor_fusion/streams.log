@@ -1,0 +1,26 @@
+[1.159s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/build --no-deps symlink_data
+[1.466s] running develop
+[1.647s] running egg_info
+[1.647s] creating 7_sensor_fusion.egg-info
+[1.665s] writing 7_sensor_fusion.egg-info/PKG-INFO
+[1.665s] writing dependency_links to 7_sensor_fusion.egg-info/dependency_links.txt
+[1.665s] writing requirements to 7_sensor_fusion.egg-info/requires.txt
+[1.665s] writing top-level names to 7_sensor_fusion.egg-info/top_level.txt
+[1.665s] writing manifest file '7_sensor_fusion.egg-info/SOURCES.txt'
+[1.705s] reading manifest file '7_sensor_fusion.egg-info/SOURCES.txt'
+[1.706s] writing manifest file '7_sensor_fusion.egg-info/SOURCES.txt'
+[1.730s] running build_ext
+[1.730s] Creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages/7-sensor-fusion.egg-link (link to .)
+[1.730s] 
+[1.730s] Installed /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion
+[1.730s] running symlink_data
+[1.730s] creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/ament_index
+[1.730s] creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/ament_index/resource_index
+[1.730s] creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/ament_index/resource_index/packages
+[1.730s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/resource/7_sensor_fusion -> /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/ament_index/resource_index/packages
+[1.730s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/7_sensor_fusion
+[1.730s] creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/7_sensor_fusion/launch
+[1.730s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/launch/sensor_fusion_slam.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/7_sensor_fusion/launch
+[1.730s] creating /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/7_sensor_fusion/config
+[1.730s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/config/ekf.yaml -> /home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/share/7_sensor_fusion/config
+[1.755s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/7_sensor_fusion/build --no-deps symlink_data

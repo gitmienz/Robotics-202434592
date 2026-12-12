@@ -1,0 +1,156 @@
+5번: 로봇 하드웨어 자율주행 - 실행 방법과 파이프라인
+=====================================================
+
+[작성한 파일]
+
+firmware/esp32/
+  CMakeLists.txt                ESP-IDF 프로젝트
+  main/main.cpp                 ESP32 펌웨어 (LiDAR, Encoder 4개, IMU, 모터, micro-ROS)
+  main/CMakeLists.txt           gpio / uart / ledc / i2c / esp_timer 드라이버 사용
+  main/idf_component.yml        micro-ROS 컴포넌트
+  main/Kconfig.projbuild        micro-ROS task stack / 우선순위
+  main/esp32_serial_transport.* 수업 UART transport (WiFi 방식에서는 빌드에 포함하지 않음)
+  (sdkconfig, dependencies.lock은 menuconfig / reconfigure 때 자동 생성)
+
+colcon_ws/src/final_project/
+  final_project/odom_dynamic_tf.py           /odom -> odom->base_footprint TF
+  launch/pcb_robot_state_publisher.launch.py pcb_robot.urdf 고정 TF
+  launch/nav_bringup_final.launch.py         Nav2 (+slam_toolbox 또는 map_server/AMCL)
+  launch/full_navigation.launch.py           위 전부 + micro_ros_agent + rviz2 한 번에 실행
+  config/nav2_params.yaml                    PCB 로봇용 Nav2 파라미터
+  urdf/pcb_robot.urdf
+  worlds/                                    보관용 (setup.py에 미포함)
+
+colcon_ws/behavior_trees/nav_to.xml          (4번에서 수정한 BT로 교체)
+colcon_ws/rviz/final_config.rviz
+colcon_ws/map/final_map.yaml/.pgm            (맵핑 후 저장)
+
+
+[ROS2-MCU 파이프라인]
+
+  ESP32 (micro-ROS, WiFi UDP)                      PC (ROS2 Jazzy)
+  ─────────────────────────────                    ─────────────────────────────────────
+  LiDAR UART ──> lidar_task ──┐                    micro_ros_agent (udp4 :8888)
+                              ├─ /scan (~10 Hz) ──> slam_toolbox / AMCL / costmap
+  Encoder ISR ─┐              │
+  IMU gyro z ──┴> control_task┼─ /odom (20 Hz) ───> odom_dynamic_tf ─> TF odom->base_footprint
+                    ▲         │                     Nav2 (bt_navigator, velocity_smoother)
+  모터 PWM <────────┘         │
+                              └─ /cmd_vel <──────── Nav2 MPPI -> velocity_smoother -> collision_monitor
+
+  TF 트리
+    map ──(AMCL 또는 slam_toolbox)──> odom ──(odom_dynamic_tf)──> base_footprint
+        ──(robot_state_publisher)──> base_link (z 0.0325) ──> base_scan (x 0.064, z 0.0642)
+
+  Gazebo가 해 주던 일을 무엇이 대신하는가
+    Gazebo LiDAR 센서          -> lidar_task: LD06 packet을 360개 거리 배열(LaserScan)로 변환
+    DiffDrive 플러그인 /odom   -> control_task: Encoder 거리 + IMU 회전량을 적분
+    DiffDrive 플러그인 TF      -> odom_dynamic_tf 노드
+    /clock (sim time)          -> rmw_uros_sync_session으로 ESP32 시계를 PC 시계에 동기화
+
+
+[main.cpp RTOS Task 구성]
+
+  encoder_isr (ISR)
+    4개 바퀴 A/B 상 모든 edge에서 실행. 이전/현재 A/B 상태로 transition_table을 찾아 count ±1.
+    portMUX spinlock으로 control_task와 count 동시 접근 방지.
+
+  control_task (core 1, 우선순위 7, 50 Hz, vTaskDelayUntil)
+    1) 바퀴별 count 변화량 -> 이동 거리 (METER_PER_COUNT = 2πR / 8332)
+    2) 좌(FL,RL)/우(FR,RR) 평균 -> 중심 이동거리, 회전량
+    3) skid-steer는 회전 시 미끄러지므로 IMU가 있으면 gyro z 적분을 회전량으로 사용
+    4) x, y, θ 적분 (중간각 사용) -> mutex로 공유
+    5) cmd_vel (v, w) -> 좌/우 목표 바퀴 속도 -> Feedforward + PI -> PWM
+    6) cmd_vel이 0.5초 이상 끊기면 정지
+    가장 높은 우선순위: 제어 주기가 밀리면 odom 적분과 모터 제어가 모두 틀어지기 때문
+
+  lidar_task (core 1, 우선순위 6)
+    UART2 230400 baud. header 0x54 0x2C로 47 byte packet 동기화 -> 12개 점의 각도/거리 계산
+    각도가 360->0으로 넘어가면 한 바퀴 완료 -> 공유 버퍼로 복사(mutex) + 시작/끝 시각 기록
+    LiDAR는 raw 180도가 정면이고 시계방향이므로 ROS 각도(정면 0, 반시계 +)로 index 변환
+
+  micro_ros_task (core 0, 우선순위 5)
+    node / publisher(/scan, /odom) / subscriber(/cmd_vel) / timer(odom 20 Hz) / executor
+    /cmd_vel 콜백은 목표 속도만 저장하고 실제 제어는 control_task가 함 (통신 지연이 제어에 영향 X)
+    scan_ready면 /scan publish, 10초마다 시간 재동기화
+    WiFi 스택과 같은 core 0, 센서/제어는 core 1로 분리
+
+
+[1. ESP-IDF 설치] (아직 설치 안 되어 있음)
+
+  eim                               # ESP-IDF v5.5.x 설치
+  # 이후 수업 가이드 44번대로 scripts/idfsh 작성, /usr/local/bin/idfsh 등록
+
+
+[2. micro-ROS Agent 빌드] (수업 가이드 59번, 처음 한 번)
+
+  cd ~/robot_navigation/colcon_ws
+  git clone -b jazzy --depth 1 https://github.com/micro-ROS/micro_ros_setup.git src/micro_ros_setup
+  rosdep install --from-paths src --ignore-src -y
+  colcon build --symlink-install --packages-select micro_ros_setup
+  source install/setup.bash
+  ros2 run micro_ros_setup create_agent_ws.sh
+  ros2 run micro_ros_setup build_agent.sh
+  source install/setup.bash
+
+
+[3. 펌웨어 빌드 / Flash]
+
+  main.cpp의 ROS_DOMAIN_ID를 echo $ROS_DOMAIN_ID 값으로 맞춘다 (비어 있으면 0)
+
+  idfsh
+  cd ~/robot_navigation/firmware/esp32
+  idf.py set-target esp32
+  idf.py reconfigure
+  idf.py menuconfig
+    micro-ROS Settings -> network interface: WLAN
+    WiFi SSID / Password, micro-ROS Agent IP = PC의 hostname -I, Port 8888
+  idf.py build
+  idf.py -p /dev/ttyUSB0 flash monitor
+
+  부팅 직후 약 1초간 IMU 영점을 잡으므로 로봇을 움직이지 않는다.
+
+
+[4. 하드웨어 보정] (처음 한 번, monitor 로그로 확인)
+
+  1) Encoder 방향: 로봇을 손으로 앞으로 밀었을 때 1초마다 찍히는
+     "enc FL= FR= RL= RR=" 4개가 모두 증가해야 한다. 감소하는 바퀴는 ENCODER_SIGN 부호 반전.
+  2) 모터 방향: teleop에서 i(전진)를 눌렀을 때 앞으로 가야 한다.
+       ros2 run teleop_twist_keyboard teleop_twist_keyboard
+     반대면 set_motor()에서 IN1/IN2를 바꾸거나 drive() 인자 부호 반전.
+  3) Gyro 방향: 위에서 봤을 때 반시계로 돌렸을 때 로그의 th가 증가해야 한다. 아니면 GYRO_Z_SIGN = -1.
+  4) 회전 보정: teleop로 제자리 1바퀴 돌려 th 변화가 실제와 다르면 EFFECTIVE_TRACK 조정
+     (IMU가 정상이면 odom 회전은 gyro를 쓰므로 명령 회전 속도에만 영향).
+  5) 저속에서 바퀴가 안 돌면 MOTOR_MIN_PWM을 올린다.
+  확인: ros2 topic hz /scan  (~10 Hz),  ros2 topic hz /odom  (20 Hz)
+
+
+[5. 맵핑]
+
+  # Agent 포함 전부 실행 (ESP32 리셋 버튼을 눌러 Agent에 다시 붙임)
+  ros2 launch final_project full_navigation.launch.py slam:=True
+
+  # 다른 터미널: 키보드로 돌아다니거나 RViz 2D Goal Pose로 탐색
+  ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+  # 지도 저장 (launch를 끄기 전에)
+  ros2 run nav2_map_server map_saver_cli -f ~/robot_navigation/colcon_ws/map/final_map
+
+
+[6. 자율주행]
+
+  ros2 launch final_project full_navigation.launch.py
+  # 지도 경로를 바꾸려면 map:=/경로/지도.yaml
+
+  RViz: 2D Pose Estimate로 로봇 위치/방향 -> 2D Goal Pose
+
+
+[검증한 것 / 못 한 것]
+
+  검증함 (하드웨어 없이, ESP32와 같은 /scan /odom /cmd_vel을 쓰는 가짜 로봇 노드로 시험)
+    - final_project 빌드, TF 체인 map -> odom -> base_footprint -> base_link -> base_scan
+    - slam:=True 맵핑 -> 장애물 돌아서 목표 도착 (SUCCEEDED)
+    - 저장한 지도 + AMCL -> 초기 위치 설정 후 목표 도착 (SUCCEEDED)
+  못 함
+    - 펌웨어 컴파일 (ESP-IDF 미설치) 및 실제 로봇 동작
+    - Encoder/모터/Gyro 부호, PI 게인, MOTOR_MIN_PWM, EFFECTIVE_TRACK는 실제 로봇에서 보정 필요

@@ -1,0 +1,154 @@
+narrow_world 자율주행 파라미터 튜닝
+====================================
+
+대상 파일 : colcon_ws/src/11_bt/config/nav2_params.yaml
+원본 백업 : colcon_ws/src/11_bt/config/nav2_params.yaml.before_tuning
+로봇      : TurtleBot3 Burger (시뮬레이션)
+
+
+[튜닝 배경]
+
+narrow_world 복도별 실제 통로 폭 (벽 좌표 기준)
+  - N (+x, 방 (6.9, 0))  : 0.75 m, (2.8, ±0.33)에 0.35 m 장애물 2개 -> 남는 틈 약 0.31 m
+  - S (-x, 방 (-6.9, 0)) : 1.00 m
+  - E (-y, 방 (0, -6.9)) : 1.25 m
+  - W (+y, 방 (0, 6.9))  : 1.50 m, 복도 끝 (0, 4.1)에 장애물
+
+Burger 외접 반경은 약 0.124 m (몸체가 중심보다 3.2 cm 뒤에 있어 뒤쪽 모서리가 가장 멂).
+기존 robot_radius 0.22는 지름 0.44 m라 N 복도 0.31 m 틈을 아예 통과할 수 없다고 판단된다.
+
+
+[1. Costmap]
+
+robot_radius -> footprint (global, local)
+  robot_radius 0.22 -> footprint [[0.045, 0.09], [0.045, -0.09], [-0.11, -0.09], [-0.11, 0.09]]
+  N 복도에는 장애물이 양쪽에 하나씩(obs_n_1 (2.8, 0.33), obs_n_2 (2.8, -0.33), 각 0.35 m) 있어
+  실제 틈은 y -0.155 ~ 0.155, 폭 0.31 m이다.
+  시행 과정:
+    - 0.13 (실제 반경 0.124 m 기준): 5 cm 격자에서 장애물이 한 칸씩 두껍게 잡히고 반경만큼
+      더 막혀 틈이 완전히 lethal -> "Failed to create plan"
+    - 0.10: 틈에 한 칸짜리 길만 남아, 센서 노이즈로 costmap이 바뀔 때마다 경로 계획이
+      성공/실패를 반복
+  Burger는 원형이 아니라 사각형이다(몸체 0.14 m 정사각형이 중심보다 3.2 cm 뒤, 바퀴 y ±0.089 m).
+  원형 반경은 가장 먼 뒤쪽 모서리 기준이라 옆으로 불필요하게 넓다.
+  URDF 충돌 형상(바퀴 바깥 y ±0.0895 m, 몸체 뒤끝 x -0.102 m)에 맞춘 사각형 footprint로 바꾸자 틈 안의 통과 가능 영역이 1칸에서 3칸으로 넓어졌다.
+  (로봇 폭 0.18 m, 틈 0.31 m -> 좌우 여유 약 6.5 cm)
+
+resolution (global, local)
+  0.05 -> 0.025
+  footprint 적용 후 경로 계획은 성공했지만 컨트롤러 출력이 거의 0("Optimizer fail to compute path")이었다.
+  틈의 좌우 여유는 6.5 cm인데, costmap은 레이저가 닿은 지점이 속한 칸 전체를 장애물로 칠하므로
+  5 cm 격자에서는 장애물이 최대 5 cm 두꺼워져 여유가 1~2 cm만 남고, 사각형 footprint가
+  lethal 칸에 닿아 모든 궤적이 충돌로 판정됐다. 2.5 cm로 줄여 이 오차를 절반으로 줄였다.
+  (local은 3x3 m 창이라 120x120칸으로 계산 부담이 크지 않다.)
+
+CostCritic consider_footprint
+  false -> true
+  footprint를 쓰는 의미가 있도록 MPPI가 궤적을 평가할 때 중심점 하나가 아니라 사각형 전체가
+  장애물과 겹치는지 검사하게 했다.
+
+global inflation_radius
+  0.7 -> 0.50
+  Global costmap은 경로 계획용이다. 0.7은 가장 좁은 복도 반폭(0.375 m)보다 훨씬 커서
+  복도 전체가 고비용으로 칠해지고 중앙과 벽 근처의 비용 차이가 작아진다.
+  0.5로 줄여 복도 안에 비용 경사가 생기게 하여 플래너가 통로 중앙으로 경로를 만들게 했다.
+
+global cost_scaling_factor
+  3.0 -> 3.5
+  벽에서 멀어질수록 비용이 조금 더 빨리 떨어지게 하여 중앙 경로를 더 뚜렷하게 했다.
+
+local inflation_radius
+  0.70 -> 0.20
+  Local costmap은 실제 주행(MPPI 궤적 평가)용이다. 넓게 부풀리면 0.31 m 틈 전체가
+  고비용이 되어 MPPI가 통과 궤적을 찾지 못하고 멈춘다. 벽 바로 근처만 피하도록 좁혔다.
+  1차로 0.30을 적용했으나 N 복도 장애물 앞 (2.56, 0.03)에서 "Optimizer fail to compute path"와
+  "Failed to make progress"가 반복되었다. 틈 중앙은 양쪽 장애물에서 각각 0.155 m밖에 떨어져 있지
+  않아, 0.30이면 틈 전체에 높은 비용이 남는다. 0.20으로 낮췄다.
+
+local cost_scaling_factor
+  3.0 -> 5.0
+  벽 근처에서만 비용이 급하게 올라가도록 하여 좁은 틈 통과를 허용했다.
+
+Global과 Local을 다르게 둔 이유
+  Global은 넓고 완만하게 -> 통로 중앙으로 가는 경로 유도
+  Local은 좁고 가파르게  -> 좁은 틈에서도 컨트롤러가 통과 가능한 궤적 확보
+
+
+[2. MPPI 컨트롤러 (FollowPath)]
+
+vx_max
+  0.5 -> 0.3
+  좁은 복도와 코너에서 감속하여 벽 충돌과 오버슈트를 줄였다.
+
+vx_min
+  -0.35 -> -0.2
+  후진은 방향 보정용 짧은 후진만 허용했다.
+
+wz_max
+  1.9 -> 1.5
+  회전이 과하게 흔들리는 현상을 줄였다.
+
+batch_size
+  2000 (유지)
+  처음에는 CPU 부담을 줄이려고 1000으로 낮췄으나, 좁은 틈에서는 통과 가능한 궤적이 극히 일부뿐이라
+  샘플 수가 적으면 그런 궤적이 아예 뽑히지 않아 "Optimizer fail to compute path"가 발생했다.
+  원래 값 2000으로 되돌렸다.
+
+
+[2-1. Progress Checker]
+
+required_movement_radius
+  0.5 -> 0.25
+movement_time_allowance
+  10.0 -> 20.0
+  vx_max를 0.3으로 낮췄고 좁은 틈에서는 더 천천히 움직인다. 또 VM에서 Gazebo 실시간 비율이
+  0.3~1.0으로 흔들려 실제 진행이 느리다. 기본값(10초 안에 0.5 m)으로는 정상 통과 중에도
+  "Failed to make progress"로 중단되어, 20초 안에 0.25 m로 기준을 완화했다.
+
+
+[3. Critic 가중치]
+
+CostCritic
+  3.81 -> 5.0
+  장애물(고비용 영역)을 피하려는 힘을 키웠다.
+
+PathAlignCritic
+  14.0 -> 10.0
+  전역 경로에 딱 붙으려는 힘을 줄여 장애물 옆에서 비켜 갈 여지를 주었다.
+
+PathFollowCritic
+  5.0 -> 6.0
+  경로를 따라 앞으로 진행하려는 힘을 키워 좁은 곳에서 멈추지 않게 했다.
+
+변경하지 않은 critic
+  ConstraintCritic 4.0, GoalCritic 5.0, GoalAngleCritic 3.0,
+  PreferForwardCritic 5.0, PathAngleCritic 2.0
+
+Critic 조합 설명
+  - MPPI는 샘플 궤적마다 모든 critic 비용을 합산해 비용이 낮은 궤적 쪽으로 제어하므로,
+    개별 값보다 critic 사이의 비율이 주행 성향을 결정한다.
+  - 경로 추종 대 장애물 회피: 튜닝 전 PathAlign : CostCritic = 14 : 3.81로 경로에 붙으려는
+    힘이 압도적이어서, 경로가 장애물에 가까우면 로봇도 그대로 붙어 지나갔다.
+    이를 10 : 5로 바꿔 장애물 회피 비중을 높였다.
+  - 부작용 보완: 회피 비중만 키우면 좁은 틈 앞에서 경로 추종과 회피가 서로 상쇄되어
+    로봇이 망설이거나 멈출 수 있다. 그래서 PathFollowCritic을 함께 올려 균형을 맞췄다.
+  - 목표 근처: GoalCritic(1.4 m), GoalAngleCritic(0.5 m)은 목표 근처에서만 작동하므로
+    복도 주행 중에는 Path 계열이, 방 도착 시에는 Goal 계열이 주도한다. 이 구조는 유지했다.
+  - 전진 선호: PreferForwardCritic은 유지하고 vx_min을 -0.2로 제한하여, 막다른 방에서
+    짧은 후진으로 방향을 고칠 수는 있되 후진 주행이 길어지지 않게 했다.
+
+
+[추가 조정 기준]
+
+N 복도 장애물에 부딪힘/긁힘 -> local inflation_radius 0.20 -> 0.25 또는 CostCritic 5 -> 6
+좁은 틈 앞에서 멈춤         -> local inflation_radius 0.20 -> 0.18 또는 PathFollowCritic 6 -> 8
+전역 경로가 벽에 붙어 계획됨 -> global inflation_radius 0.50 -> 0.60
+좌우로 흔들리며 주행         -> temperature 0.3 -> 0.2 또는 wz_max 하향
+
+
+[결과 기록]
+
+N (6.9, 0)   : 튜닝 전 -              / 튜닝 후 -
+S (-6.9, 0)  : 튜닝 전 -              / 튜닝 후 -
+W (0, 6.9)   : 튜닝 전 -              / 튜닝 후 -
+E (0, -6.9)  : 튜닝 전 -              / 튜닝 후 -

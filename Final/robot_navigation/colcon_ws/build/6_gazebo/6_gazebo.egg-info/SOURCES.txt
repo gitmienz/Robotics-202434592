@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+6_gazebo/__init__.py
+6_gazebo.egg-info/PKG-INFO
+6_gazebo.egg-info/SOURCES.txt
+6_gazebo.egg-info/dependency_links.txt
+6_gazebo.egg-info/requires.txt
+6_gazebo.egg-info/top_level.txt
+6_gazebo.egg-info/zip-safe
+launch/my_world.launch.py
+resource/6_gazebo
+worlds/custom_world.world

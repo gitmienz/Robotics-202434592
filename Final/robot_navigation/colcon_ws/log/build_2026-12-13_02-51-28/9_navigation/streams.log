@@ -1,0 +1,34 @@
+[1.055s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/9_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/9_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/9_navigation/build --no-deps symlink_data
+[1.362s] running develop
+[1.561s] running egg_info
+[1.561s] creating 9_navigation.egg-info
+[1.579s] writing 9_navigation.egg-info/PKG-INFO
+[1.580s] writing dependency_links to 9_navigation.egg-info/dependency_links.txt
+[1.580s] writing requirements to 9_navigation.egg-info/requires.txt
+[1.581s] writing top-level names to 9_navigation.egg-info/top_level.txt
+[1.585s] writing manifest file '9_navigation.egg-info/SOURCES.txt'
+[1.623s] reading manifest file '9_navigation.egg-info/SOURCES.txt'
+[1.623s] writing manifest file '9_navigation.egg-info/SOURCES.txt'
+[1.641s] running build_ext
+[1.641s] Creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages/9-navigation.egg-link (link to .)
+[1.641s] 
+[1.642s] Installed /home/mienz/robot_navigation/colcon_ws/build/9_navigation
+[1.642s] running symlink_data
+[1.642s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/ament_index
+[1.642s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/ament_index/resource_index
+[1.642s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/ament_index/resource_index/packages
+[1.643s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/resource/9_navigation -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/ament_index/resource_index/packages
+[1.643s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation
+[1.643s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/launch
+[1.643s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/launch/my_nav_world.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/launch
+[1.644s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/launch/spawn_my_burger_edit.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/launch
+[1.644s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/config
+[1.644s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/config/turtlebot3_burger_bridge.yaml -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/config
+[1.644s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/worlds
+[1.644s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/worlds/custom_world.world -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/worlds
+[1.645s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/models
+[1.645s] creating /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/models/turtlebot3_burger
+[1.647s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/models/turtlebot3_burger/model-1_4.sdf -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/models/turtlebot3_burger
+[1.647s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/models/turtlebot3_burger/model.config -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/models/turtlebot3_burger
+[1.647s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/9_navigation/models/turtlebot3_burger/model.sdf -> /home/mienz/robot_navigation/colcon_ws/install/9_navigation/share/9_navigation/models/turtlebot3_burger
+[1.679s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/9_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/9_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/9_navigation/build --no-deps symlink_data

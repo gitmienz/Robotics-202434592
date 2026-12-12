@@ -1,0 +1,27 @@
+[1.457s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/4_transform': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/4_transform/build --no-deps symlink_data
+[1.874s] running develop
+[2.091s] running egg_info
+[2.091s] creating 4_transform.egg-info
+[2.111s] writing 4_transform.egg-info/PKG-INFO
+[2.111s] writing dependency_links to 4_transform.egg-info/dependency_links.txt
+[2.111s] writing entry points to 4_transform.egg-info/entry_points.txt
+[2.111s] writing requirements to 4_transform.egg-info/requires.txt
+[2.111s] writing top-level names to 4_transform.egg-info/top_level.txt
+[2.111s] writing manifest file '4_transform.egg-info/SOURCES.txt'
+[2.148s] reading manifest file '4_transform.egg-info/SOURCES.txt'
+[2.149s] writing manifest file '4_transform.egg-info/SOURCES.txt'
+[2.195s] running build_ext
+[2.195s] Creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4-transform.egg-link (link to .)
+[2.195s] Installing lidar_mappper script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.195s] Installing tf_dynamic script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.195s] Installing tf_listener script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.195s] Installing tf_static script to /home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.195s] 
+[2.195s] Installed /home/mienz/robot_navigation/colcon_ws/build/4_transform
+[2.195s] running symlink_data
+[2.195s] creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index
+[2.195s] creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index
+[2.195s] creating /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+[2.195s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/4_transform/resource/4_transform -> /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+[2.195s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/4_transform/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/4_transform/share/4_transform
+[2.239s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/4_transform' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/4_transform/build --no-deps symlink_data

@@ -1,0 +1,32 @@
+[7.260s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/final_project': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/final_project/build --no-deps symlink_data
+[8.710s] running develop
+[9.607s] running egg_info
+[9.607s] creating final_project.egg-info
+[9.732s] writing final_project.egg-info/PKG-INFO
+[9.733s] writing dependency_links to final_project.egg-info/dependency_links.txt
+[9.739s] writing entry points to final_project.egg-info/entry_points.txt
+[9.739s] writing requirements to final_project.egg-info/requires.txt
+[9.739s] writing top-level names to final_project.egg-info/top_level.txt
+[9.739s] writing manifest file 'final_project.egg-info/SOURCES.txt'
+[9.918s] reading manifest file 'final_project.egg-info/SOURCES.txt'
+[9.921s] writing manifest file 'final_project.egg-info/SOURCES.txt'
+[10.033s] running build_ext
+[10.033s] Creating /home/mienz/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final-project.egg-link (link to .)
+[10.039s] Installing odom_dynamic_tf script to /home/mienz/robot_navigation/colcon_ws/install/final_project/lib/final_project
+[10.044s] 
+[10.044s] Installed /home/mienz/robot_navigation/colcon_ws/build/final_project
+[10.044s] running symlink_data
+[10.044s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index
+[10.044s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index
+[10.044s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/resource/final_project -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project
+[10.044s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/full_navigation.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/nav_bringup_final.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/pcb_robot_state_publisher.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[10.044s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/config
+[10.044s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/config/nav2_params.yaml -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/config
+[10.046s] creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf
+[10.047s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/urdf/pcb_robot.urdf -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf
+[10.179s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/final_project' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/final_project/build --no-deps symlink_data

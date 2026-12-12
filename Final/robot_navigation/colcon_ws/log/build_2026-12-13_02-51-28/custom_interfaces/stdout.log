@@ -1,0 +1,293 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (3.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/mienz/robot_navigation/colcon_ws/build/custom_interfaces
+[  1%] Generating Rust code for ROS interfaces
+[  3%] Generating type hashes for ROS interfaces
+[  3%] Built target custom_interfaces__rosidl_generator_type_description
+[  3%] Built target custom_interfaces__rs
+[  4%] Generating C code for ROS interfaces
+[  4%] Built target ament_cmake_python_symlink_custom_interfaces
+[  6%] Generating C++ code for ROS interfaces
+[  6%] Built target custom_interfaces__cpp
+[  7%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__description.c.o
+[  9%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__functions.c.o
+running egg_info
+creating custom_interfaces.egg-info
+writing custom_interfaces.egg-info/PKG-INFO
+writing dependency_links to custom_interfaces.egg-info/dependency_links.txt
+writing top-level names to custom_interfaces.egg-info/top_level.txt
+writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[ 10%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/num__type_support.c.o
+reading manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[ 12%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__description.c.o
+[ 12%] Built target ament_cmake_python_build_custom_interfaces_egg
+[ 13%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__functions.c.o
+[ 15%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/add_two_ints__type_support.c.o
+[ 16%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__description.c.o
+[ 18%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__functions.c.o
+[ 20%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/msg/detail/robot_pose__type_support.c.o
+[ 21%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__description.c.o
+[ 23%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__functions.c.o
+[ 24%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_c.dir/rosidl_generator_c/custom_interfaces/srv/detail/move_robot__type_support.c.o
+[ 26%] Linking C shared library libcustom_interfaces__rosidl_generator_c.so
+[ 26%] Built target custom_interfaces__rosidl_generator_c
+[ 27%] Generating C type support for eProsima Fast-RTPS
+[ 29%] Generating C++ type support dispatch for ROS interfaces
+[ 30%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/msg/num__type_support.cpp.o
+[ 32%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/msg/detail/num__type_support_c.cpp.o
+[ 33%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/add_two_ints__type_support.cpp.o
+[ 35%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/add_two_ints__type_support_c.cpp.o
+[ 36%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/msg/robot_pose__type_support.cpp.o
+[ 38%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interfaces/srv/move_robot__type_support.cpp.o
+[ 40%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/msg/detail/robot_pose__type_support_c.cpp.o
+[ 41%] Linking CXX shared library libcustom_interfaces__rosidl_typesupport_cpp.so
+[ 43%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interfaces/srv/detail/move_robot__type_support_c.cpp.o
+[ 43%] Built target custom_interfaces__rosidl_typesupport_cpp
+[ 44%] Generating C introspection for ROS interfaces
+[ 46%] Building C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/msg/detail/num__type_support.c.o
+[ 47%] Linking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_c.so
+[ 49%] Building C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/add_two_ints__type_support.c.o
+[ 50%] Building C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/msg/detail/robot_pose__type_support.c.o
+[ 50%] Built target custom_interfaces__rosidl_typesupport_fastrtps_c
+[ 52%] Generating C type support dispatch for ROS interfaces
+[ 53%] Building C object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interfaces/srv/detail/move_robot__type_support.c.o
+[ 55%] Linking C shared library libcustom_interfaces__rosidl_typesupport_introspection_c.so
+[ 55%] Built target custom_interfaces__rosidl_typesupport_introspection_c
+[ 56%] Generating C++ type support for eProsima Fast-RTPS
+[ 58%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/msg/num__type_support.cpp.o
+[ 60%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/add_two_ints__type_support.cpp.o
+[ 61%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/msg/robot_pose__type_support.cpp.o
+[ 63%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interfaces/srv/move_robot__type_support.cpp.o
+[ 64%] Linking CXX shared library libcustom_interfaces__rosidl_typesupport_c.so
+[ 64%] Built target custom_interfaces__rosidl_typesupport_c
+[ 66%] Generating C++ introspection for ROS interfaces
+[ 67%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/msg/detail/dds_fastrtps/num__type_support.cpp.o
+[ 69%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/msg/detail/num__type_support.cpp.o
+[ 70%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/add_two_ints__type_support.cpp.o
+[ 72%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/add_two_ints__type_support.cpp.o
+[ 73%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/msg/detail/robot_pose__type_support.cpp.o
+[ 75%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/msg/detail/dds_fastrtps/robot_pose__type_support.cpp.o
+[ 76%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interfaces/srv/detail/move_robot__type_support.cpp.o
+[ 78%] Building CXX object CMakeFiles/custom_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interfaces/srv/detail/dds_fastrtps/move_robot__type_support.cpp.o
+[ 80%] Linking CXX shared library libcustom_interfaces__rosidl_typesupport_introspection_cpp.so
+[ 80%] Built target custom_interfaces__rosidl_typesupport_introspection_cpp
+[ 81%] Linking CXX shared library libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[ 81%] Built target custom_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 81%] Built target custom_interfaces
+[ 83%] Generating Python code for ROS interfaces
+[ 83%] Built target custom_interfaces__py
+[ 84%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_add_two_ints_s.c.o
+[ 86%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/msg/_num_s.c.o
+[ 87%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/msg/_robot_pose_s.c.o
+[ 89%] Building C object CMakeFiles/custom_interfaces__rosidl_generator_py.dir/rosidl_generator_py/custom_interfaces/srv/_move_robot_s.c.o
+[ 90%] Linking C shared library libcustom_interfaces__rosidl_generator_py.so
+[ 90%] Built target custom_interfaces__rosidl_generator_py
+[ 92%] Building C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 93%] Building C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 95%] Linking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[ 95%] Built target custom_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 96%] Building C object CMakeFiles/custom_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c.o
+[ 98%] Linking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+[ 98%] Built target custom_interfaces_s__rosidl_typesupport_introspection_c
+[100%] Linking C shared module rosidl_generator_py/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+[100%] Built target custom_interfaces_s__rosidl_typesupport_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/ament_index/resource_index/rosidl_interfaces/custom_interfaces
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/Num.json
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.json
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.json
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.json
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__functions.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__struct.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__functions.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__struct.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/num.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/robot_pose.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/add_two_ints.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__functions.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__struct.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__functions.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__struct.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/move_robot.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/library_path.sh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/library_path.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__builder.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__struct.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__traits.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__type_support.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__builder.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__struct.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__traits.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__type_support.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/num.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/robot_pose.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/add_two_ints.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__builder.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__struct.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__traits.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__type_support.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__builder.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__struct.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__traits.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__type_support.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/move_robot.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/msg/detail/robot_pose__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/include/custom_interfaces/custom_interfaces/srv/detail/move_robot__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.sh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/pythonpath.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/_custom_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/__init__.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num_s.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose_s.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints_s.c
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot.py
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot_s.c
+-- Up-to-date symlink: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/custom_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/Cargo.toml
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/build.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/src/lib.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/src/msg.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/src/msg/rmw.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/src/srv.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/rust/src/srv/rmw.rs
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/Num.idl
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.idl
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.idl
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.idl
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/Num.msg
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/AddTwoInts.srv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/msg/RobotPose.msg
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/srv/MoveRobot.srv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/ament_index/resource_index/package_run_dependencies/custom_interfaces
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/ament_index/resource_index/parent_prefix_path/custom_interfaces
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/path.sh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/environment/path.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/local_setup.bash
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/local_setup.sh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/local_setup.zsh
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/local_setup.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/package.dsv
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/ament_index/resource_index/packages/custom_interfaces
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfacesConfig-version.cmake
+-- Symlinking: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/package.xml
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/__init__.py'...
+Listing '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/__init__.py'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_num.py'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/msg/_robot_pose.py'...
+Listing '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/__init__.py'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_add_two_ints.py'...
+Compiling '/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages/custom_interfaces/srv/_move_robot.py'...
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/lib/libcustom_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/custom_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/mienz/robot_navigation/colcon_ws/install/custom_interfaces/share/custom_interfaces/cmake/export_custom_interfaces__rosidl_generator_pyExport-noconfig.cmake

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="680" viewBox="0 0 1340 680"
+     font-family="'Noto Sans CJK KR', 'Noto Sans KR', sans-serif">
+  <!-- simple_escape.py 장애물 회피 + 탈출 FSM -->
+  <defs>
+    <marker id="a-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <marker id="a-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#C05621"/>
+    </marker>
+    <marker id="a-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9B2C2C"/>
+    </marker>
+    <marker id="a-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2B6CB0"/>
+    </marker>
+  </defs>
+
+  <rect width="1340" height="680" fill="#fff"/>
+  <text x="670" y="48" text-anchor="middle" font-size="26" font-weight="700" fill="#1a1a1a">simple_escape.py — 장애물 회피 FSM</text>
+
+  <!-- 시작점 -->
+  <circle cx="60" cy="330" r="9" fill="#222"/>
+  <line x1="69" y1="330" x2="153" y2="330" stroke="#444" stroke-width="2" marker-end="url(#a-gray)"/>
+
+  <!-- MOVE 자기 전이 -->
+  <path d="M200,262 C150,140 310,140 260,262" fill="none" stroke="#444" stroke-width="2" marker-end="url(#a-gray)"/>
+  <text x="230" y="112" text-anchor="middle" font-size="15" fill="#222"><tspan font-weight="700">front_min &gt; 0.25 m</tspan></text>
+  <text x="230" y="132" text-anchor="middle" font-size="13" fill="#333">v = 0.2, ω = 0 · changed = 0, pre_angle = 0</text>
+
+  <!-- MOVE 상태 -->
+  <circle cx="230" cy="330" r="75" fill="#DCEBFA" stroke="#2B6CB0" stroke-width="3"/>
+  <text x="230" y="328" text-anchor="middle" font-size="24" font-weight="700" fill="#1a365d">MOVE</text>
+  <text x="230" y="352" text-anchor="middle" font-size="14" fill="#1a365d">직진</text>
+
+  <!-- MOVE → 판단 -->
+  <line x1="305" y1="330" x2="466" y2="330" stroke="#444" stroke-width="2" marker-end="url(#a-gray)"/>
+  <text x="388" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#222">front_min ≤ 0.25 m</text>
+
+  <!-- 회전 방향 판단 -->
+  <polygon points="470,330 590,270 710,330 590,390" fill="#F2F2F2" stroke="#666" stroke-width="2"/>
+  <text x="590" y="326" text-anchor="middle" font-size="15" font-weight="700" fill="#222">회전 방향 결정</text>
+  <text x="590" y="347" text-anchor="middle" font-size="12" fill="#444">dir = 좌/우 중 넓은 쪽</text>
+
+  <!-- 일반 회전 (changed < 2) -->
+  <path d="M590,270 C620,180 860,180 924,274" fill="none" stroke="#C05621" stroke-width="2.5" marker-end="url(#a-orange)"/>
+  <text x="757" y="138" text-anchor="middle" font-size="15" fill="#7B341E"><tspan font-weight="700">changed &lt; 2</tspan> (일반 회전)</text>
+  <text x="757" y="158" text-anchor="middle" font-size="13" fill="#333">방향이 바뀌면 changed += 1</text>
+  <text x="757" y="177" text-anchor="middle" font-size="13" fill="#333">target = yaw + dir · U(30°, 90°)</text>
+
+  <!-- 탈출 회전 (changed >= 2) -->
+  <path d="M590,390 C620,480 860,480 924,386" fill="none" stroke="#9B2C2C" stroke-width="3.5" marker-end="url(#a-red)"/>
+  <text x="757" y="487" text-anchor="middle" font-size="15" fill="#742A2A"><tspan font-weight="700">changed ≥ 2</tspan> (진동 감지 → 탈출)</text>
+  <text x="757" y="507" text-anchor="middle" font-size="13" fill="#333">dir = pre_angle (직전 방향 유지)</text>
+  <text x="757" y="526" text-anchor="middle" font-size="13" fill="#333">target = yaw + dir · 90°, changed = 0</text>
+
+  <!-- TURN 상태 -->
+  <circle cx="980" cy="330" r="75" fill="#FDEBD3" stroke="#C05621" stroke-width="3"/>
+  <text x="980" y="328" text-anchor="middle" font-size="24" font-weight="700" fill="#652B19">TURN</text>
+  <text x="980" y="352" text-anchor="middle" font-size="14" fill="#652B19">제자리 회전</text>
+
+  <!-- TURN 자기 전이 -->
+  <path d="M1048,298 C1150,240 1150,420 1048,362" fill="none" stroke="#444" stroke-width="2" marker-end="url(#a-gray)"/>
+  <text x="1140" y="322" font-size="15" font-weight="700" fill="#222">|target − yaw| &gt; 0.05 rad</text>
+  <text x="1140" y="344" font-size="13" fill="#333">v = 0, ω = ±0.5</text>
+
+  <!-- TURN → MOVE 복귀 -->
+  <path d="M980,405 C980,650 230,650 230,409" fill="none" stroke="#2B6CB0" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a-blue)"/>
+  <text x="605" y="614" text-anchor="middle" font-size="15" font-weight="700" fill="#1a365d">|target − yaw| ≤ 0.05 rad</text>
+  <text x="605" y="634" text-anchor="middle" font-size="13" fill="#333">목표 방향 도달 → 직진 재개</text>
+</svg>

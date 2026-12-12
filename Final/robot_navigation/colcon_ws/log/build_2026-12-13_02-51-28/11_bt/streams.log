@@ -1,0 +1,35 @@
+[1.088s] Invoking command in '/home/mienz/robot_navigation/colcon_ws/build/11_bt': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/11_bt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/11_bt/build --no-deps symlink_data
+[1.423s] running develop
+[1.655s] running egg_info
+[1.655s] creating 11_bt.egg-info
+[1.674s] writing 11_bt.egg-info/PKG-INFO
+[1.674s] writing dependency_links to 11_bt.egg-info/dependency_links.txt
+[1.675s] writing requirements to 11_bt.egg-info/requires.txt
+[1.676s] writing top-level names to 11_bt.egg-info/top_level.txt
+[1.676s] writing manifest file '11_bt.egg-info/SOURCES.txt'
+[1.712s] reading manifest file '11_bt.egg-info/SOURCES.txt'
+[1.713s] writing manifest file '11_bt.egg-info/SOURCES.txt'
+[1.808s] running build_ext
+[1.809s] Creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11-bt.egg-link (link to .)
+[1.810s] 
+[1.810s] Installed /home/mienz/robot_navigation/colcon_ws/build/11_bt
+[1.810s] running symlink_data
+[1.810s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index
+[1.810s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index
+[1.810s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+[1.810s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/resource/11_bt -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+[1.813s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt
+[1.813s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/launch/nav_bringup_bt.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+[1.814s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/config/nav2_params.yaml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+[1.814s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees
+[1.814s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/nav2_tree_nodes.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/navigate_to_pose_w_replanning_and_recovery.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/original/navigate_through_poses_w_replanning_and_recovery.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+[1.814s] creating /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav2_tree_nodes.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav_to.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+[1.814s] symbolically linking /home/mienz/robot_navigation/colcon_ws/build/11_bt/behavior_trees/edit/nav_thru.xml -> /home/mienz/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+[1.837s] Invoked command in '/home/mienz/robot_navigation/colcon_ws/build/11_bt' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mienz/robot_navigation/colcon_ws/build/11_bt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mienz/robot_navigation/colcon_ws/build/11_bt/build --no-deps symlink_data

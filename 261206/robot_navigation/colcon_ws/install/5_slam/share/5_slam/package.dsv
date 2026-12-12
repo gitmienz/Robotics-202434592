@@ -1,6 +1,0 @@
-source;share/5_slam/hook/pythonpath.ps1
-source;share/5_slam/hook/pythonpath.dsv
-source;share/5_slam/hook/pythonpath.sh
-source;share/5_slam/hook/ament_prefix_path.ps1
-source;share/5_slam/hook/ament_prefix_path.dsv
-source;share/5_slam/hook/ament_prefix_path.sh

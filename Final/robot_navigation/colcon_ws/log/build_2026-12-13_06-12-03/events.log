@@ -1,0 +1,150 @@
+[0.000000] (-) TimerEvent: {}
+[0.003768] (-) JobUnselected: {'identifier': '10_costmap'}
+[0.003808] (-) JobUnselected: {'identifier': '11_bt'}
+[0.003822] (-) JobUnselected: {'identifier': '1_pubsub'}
+[0.003832] (-) JobUnselected: {'identifier': '2_srvmsg'}
+[0.003841] (-) JobUnselected: {'identifier': '3_lidar'}
+[0.003850] (-) JobUnselected: {'identifier': '4_transform'}
+[0.003858] (-) JobUnselected: {'identifier': '5_slam'}
+[0.003866] (-) JobUnselected: {'identifier': '6_gazebo'}
+[0.003873] (-) JobUnselected: {'identifier': '7_sensor_fusion'}
+[0.003881] (-) JobUnselected: {'identifier': '8_custom_config'}
+[0.003888] (-) JobUnselected: {'identifier': '9_navigation'}
+[0.003896] (-) JobUnselected: {'identifier': 'custom_interfaces'}
+[0.003905] (final_project) JobQueued: {'identifier': 'final_project', 'dependencies': OrderedDict()}
+[0.003917] (final_project) JobStarted: {'identifier': 'final_project'}
+[0.100508] (-) TimerEvent: {}
+[0.203836] (-) TimerEvent: {}
+[0.305553] (-) TimerEvent: {}
+[0.406843] (-) TimerEvent: {}
+[0.507126] (-) TimerEvent: {}
+[0.610346] (-) TimerEvent: {}
+[0.710536] (-) TimerEvent: {}
+[0.814779] (-) TimerEvent: {}
+[0.915008] (-) TimerEvent: {}
+[1.015518] (-) TimerEvent: {}
+[1.115928] (-) TimerEvent: {}
+[1.218935] (-) TimerEvent: {}
+[1.319592] (-) TimerEvent: {}
+[1.420144] (-) TimerEvent: {}
+[1.523690] (-) TimerEvent: {}
+[1.624105] (-) TimerEvent: {}
+[1.724325] (-) TimerEvent: {}
+[1.824552] (-) TimerEvent: {}
+[1.926937] (-) TimerEvent: {}
+[2.028549] (-) TimerEvent: {}
+[2.128794] (-) TimerEvent: {}
+[2.230050] (-) TimerEvent: {}
+[2.331729] (-) TimerEvent: {}
+[2.432707] (-) TimerEvent: {}
+[2.536467] (-) TimerEvent: {}
+[2.636765] (-) TimerEvent: {}
+[2.739285] (-) TimerEvent: {}
+[2.839652] (-) TimerEvent: {}
+[2.941368] (-) TimerEvent: {}
+[3.042094] (-) TimerEvent: {}
+[3.142353] (-) TimerEvent: {}
+[3.242591] (-) TimerEvent: {}
+[3.343699] (-) TimerEvent: {}
+[3.449861] (-) TimerEvent: {}
+[3.550067] (-) TimerEvent: {}
+[3.650189] (-) TimerEvent: {}
+[3.750508] (-) TimerEvent: {}
+[3.855990] (-) TimerEvent: {}
+[3.956336] (-) TimerEvent: {}
+[4.056781] (-) TimerEvent: {}
+[4.160810] (-) TimerEvent: {}
+[4.263423] (-) TimerEvent: {}
+[4.364115] (-) TimerEvent: {}
+[4.464397] (-) TimerEvent: {}
+[4.565009] (-) TimerEvent: {}
+[4.668220] (-) TimerEvent: {}
+[4.768445] (-) TimerEvent: {}
+[4.868809] (-) TimerEvent: {}
+[4.970814] (-) TimerEvent: {}
+[5.072307] (-) TimerEvent: {}
+[5.174431] (-) TimerEvent: {}
+[5.274739] (-) TimerEvent: {}
+[5.375001] (-) TimerEvent: {}
+[5.475262] (-) TimerEvent: {}
+[5.576344] (-) TimerEvent: {}
+[5.676593] (-) TimerEvent: {}
+[5.779970] (-) TimerEvent: {}
+[5.881371] (-) TimerEvent: {}
+[5.981943] (-) TimerEvent: {}
+[6.082144] (-) TimerEvent: {}
+[6.182881] (-) TimerEvent: {}
+[6.283190] (-) TimerEvent: {}
+[6.384818] (-) TimerEvent: {}
+[6.485024] (-) TimerEvent: {}
+[6.586848] (-) TimerEvent: {}
+[6.687495] (-) TimerEvent: {}
+[6.787926] (-) TimerEvent: {}
+[6.892408] (-) TimerEvent: {}
+[6.992600] (-) TimerEvent: {}
+[7.092823] (-) TimerEvent: {}
+[7.194032] (-) TimerEvent: {}
+[7.261566] (final_project) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/mienz/robot_navigation/colcon_ws/build/final_project/build', '--no-deps', 'symlink_data'], 'cwd': '/home/mienz/robot_navigation/colcon_ws/build/final_project', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'EGL_PLATFORM': 'wayland', 'USE_LOCAL_OAUTH': '', 'CLAUDE_CODE_TERMINAL_MCP_TOOLS': 'mcp__ccd_turn__wrap_up', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'AI_AGENT': 'claude-code_2-1-345_agent', 'USER': 'mienz', 'CLAUDE_CODE_ENTRYPOINT': 'claude-desktop', 'CLAUDE_DESKTOP_STARTED_PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_EDITOR': 'true', 'CLAUDE_CODE_EAGER_FLUSH': '1', 'XDG_SESSION_TYPE': 'wayland', 'CLAUDE_AGENT_SDK_VERSION': '0.3.345', 'CLAUDE_CODE_SESSION_ATTENDED': '1', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'CLAUDE_CODE_MESSAGING_TOKEN': '812d0b9f1ebbd811ab2d35984dc42bdd', 'HOME': '/home/mienz', 'CHROME_DESKTOP': 'com.anthropic.Claude.desktop', 'CLAUDE_CODE_HOST_SHORT_TEMP_DIRS': '1', 'DISABLE_MICROCOMPACT': '1', 'OLDPWD': '/home/mienz/robot_navigation/colcon_ws/rviz', 'USE_STAGING_OAUTH': '', 'DESKTOP_SESSION': 'ubuntu', 'BUN_CONFIG_CONNECT_ATTEMPT_DELAY_MS': '0', 'CLAUDE_CODE_DESKTOP_APP_VERSION': '19.9903.1', 'GIO_LAUNCHED_DESKTOP_FILE': '/home/mienz/.local/share/applications/com.anthropic.Claude.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'CLAUDE_CODE_CHILD_SESSION': '1', 'MANAGERPID': '1861', 'SYSTEMD_EXEC_PID': '2099', 'IM_CONFIG_CHECK_ENV': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2977', 'CLAUDE_CODE_SDK_HAS_HOST_AUTH_REFRESH': '1', 'CLAUDE_CODE_HOST_SESSION_ID': 'local_796ace03-7b40-486e-88b2-40eddd5d30fa', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'API_TIMEOUT_MS': '900000', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'mienz', 'CLAUDE_CODE_SIMPLE': '0', 'PYTHONDONTWRITEBYTECODE': '1', 'CLAUDE_CODE_EMIT_STARTUP_TIMING': '1', 'JOURNAL_STREAM': '10:28823', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CLAUDE_CODE_CHILD_NOTES_DIR': '/tmp/claude-1000/-home-mienz-robot-navigation/7ac707be-d2b2-40ab-af74-23c52e7563ae/started', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mienz', 'ANTHROPIC_BASE_URL': 'https://api.anthropic.com', 'BUN_ENABLE_CRASH_REPORTING': '0', 'CLAUDE_CODE_ENABLE_ASK_USER_QUESTION_TOOL': 'true', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'CLAUDE_CODE_USER_EMAIL': 'mienzn1017@gmail.com', 'FC_FONTATIONS': '1', 'CLAUDE_CODE_ACCOUNT_UUID': 'b0743912-ac92-4530-b8f6-7cfa2ac0cc13', 'CLAUDE_CODE_REPORT_FINDINGS': '1', 'CLAUDE_AGENT_SDK_MCP_NO_PREFIX': '0', 'MCP_CONNECTION_NONBLOCKING': 'true', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/mienz-VMware-Virtual-Platform:@/tmp/.ICE-unix/2060,unix/mienz-VMware-Virtual-Platform:/tmp/.ICE-unix/2060', 'INVOCATION_ID': '87c446150af64b11b24f1ff1bbb6f425', 'COREPACK_ENABLE_AUTO_PIN': '0', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'CLAUDE_CODE_ORGANIZATION_UUID': '2a331124-8a65-4afc-bb33-7c0502f72d6e', 'CLAUDE_EFFORT': 'medium', 'DISPLAY': ':0', 'MCP_SERVER_CONNECTION_BATCH_SIZE': '8', 'CLAUDE_PID': '3285', 'NoDefaultCurrentDirectoryInExePath': '1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.HP47Z3', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'CLAUDE_CODE_STARTUP_FAILURE_RESULTS': '1', 'QT_ACCESSIBILITY': '1', 'CLAUDE_PREVIEW_CLASSIFIER_FLOOR': '1', 'CLAUDE_CODE_HOST_SHORT_SCRATCHPAD': '1', 'CLAUDE_CODE_DISABLE_TERMINAL_TITLE': '1', 'GDMSESSION': 'ubuntu', 'CLAUDE_CODE_EMIT_TOOL_USE_SUMMARIES': 'false', 'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING': 'true', 'CLAUDE_CODE_SESSION_ID': '7ac707be-d2b2-40ab-af74-23c52e7563ae', 'CLAUDE_CODE_DISABLE_CRON': '', 'NODE_USE_SYSTEM_CA': '1', 'CLAUDECODE': '1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mienz/robot_navigation/colcon_ws/build/final_project', 'CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS': '1', 'DISABLE_AUTOUPDATER': '1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'CLAUDE_CODE_EXECPATH': '/home/mienz/.config/Claude/claude-code/2.1.345/6a14abf06806/claude', 'PYTHONPATH': '/home/mienz/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mienz/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CLAUDE_DESKTOP_NARROWED_PATH': '/usr/local/bin:/usr/local/sbin:/usr/bin:/bin:/usr/sbin:/sbin:/snap/bin:/run/current-system/sw/bin:/run/current-system/profile/bin', 'CLAUDE_CODE_MESSAGING_SOCKET': '/run/user/1000/cc-socks/3285.sock', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[7.297887] (-) TimerEvent: {}
+[7.399039] (-) TimerEvent: {}
+[7.499308] (-) TimerEvent: {}
+[7.600473] (-) TimerEvent: {}
+[7.700798] (-) TimerEvent: {}
+[7.805627] (-) TimerEvent: {}
+[7.906769] (-) TimerEvent: {}
+[8.007000] (-) TimerEvent: {}
+[8.107675] (-) TimerEvent: {}
+[8.207931] (-) TimerEvent: {}
+[8.316467] (-) TimerEvent: {}
+[8.417094] (-) TimerEvent: {}
+[8.521398] (-) TimerEvent: {}
+[8.623403] (-) TimerEvent: {}
+[8.713654] (final_project) StdoutLine: {'line': b'running develop\n'}
+[8.725501] (-) TimerEvent: {}
+[8.825876] (-) TimerEvent: {}
+[8.928149] (-) TimerEvent: {}
+[9.029914] (-) TimerEvent: {}
+[9.132313] (-) TimerEvent: {}
+[9.234394] (-) TimerEvent: {}
+[9.335491] (-) TimerEvent: {}
+[9.435880] (-) TimerEvent: {}
+[9.539173] (-) TimerEvent: {}
+[9.610768] (final_project) StdoutLine: {'line': b'running egg_info\n'}
+[9.610921] (final_project) StdoutLine: {'line': b'creating final_project.egg-info\n'}
+[9.639448] (-) TimerEvent: {}
+[9.736137] (final_project) StdoutLine: {'line': b'writing final_project.egg-info/PKG-INFO\n'}
+[9.736341] (final_project) StdoutLine: {'line': b'writing dependency_links to final_project.egg-info/dependency_links.txt\n'}
+[9.739841] (final_project) StdoutLine: {'line': b'writing entry points to final_project.egg-info/entry_points.txt\n'}
+[9.743102] (-) TimerEvent: {}
+[9.743127] (final_project) StdoutLine: {'line': b'writing requirements to final_project.egg-info/requires.txt\n'}
+[9.743195] (final_project) StdoutLine: {'line': b'writing top-level names to final_project.egg-info/top_level.txt\n'}
+[9.743250] (final_project) StdoutLine: {'line': b"writing manifest file 'final_project.egg-info/SOURCES.txt'\n"}
+[9.843273] (-) TimerEvent: {}
+[9.922243] (final_project) StdoutLine: {'line': b"reading manifest file 'final_project.egg-info/SOURCES.txt'\n"}
+[9.924997] (final_project) StdoutLine: {'line': b"writing manifest file 'final_project.egg-info/SOURCES.txt'\n"}
+[9.948356] (-) TimerEvent: {}
+[10.037025] (final_project) StdoutLine: {'line': b'running build_ext\n'}
+[10.037213] (final_project) StdoutLine: {'line': b'Creating /home/mienz/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final-project.egg-link (link to .)\n'}
+[10.043010] (final_project) StdoutLine: {'line': b'Installing odom_dynamic_tf script to /home/mienz/robot_navigation/colcon_ws/install/final_project/lib/final_project\n'}
+[10.047688] (final_project) StdoutLine: {'line': b'\n'}
+[10.047792] (final_project) StdoutLine: {'line': b'Installed /home/mienz/robot_navigation/colcon_ws/build/final_project\n'}
+[10.047849] (final_project) StdoutLine: {'line': b'running symlink_data\n'}
+[10.047901] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index\n'}
+[10.047949] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index\n'}
+[10.047996] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages\n'}
+[10.048041] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/resource/final_project -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages\n'}
+[10.048089] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/package.xml -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project\n'}
+[10.048137] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch\n'}
+[10.048183] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/full_navigation.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch\n'}
+[10.048228] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/nav_bringup_final.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch\n'}
+[10.048273] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/launch/pcb_robot_state_publisher.launch.py -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/launch\n'}
+[10.048318] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/config\n'}
+[10.048362] (-) TimerEvent: {}
+[10.048372] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/config/nav2_params.yaml -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/config\n'}
+[10.048421] (final_project) StdoutLine: {'line': b'creating /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf\n'}
+[10.050267] (final_project) StdoutLine: {'line': b'symbolically linking /home/mienz/robot_navigation/colcon_ws/build/final_project/urdf/pcb_robot.urdf -> /home/mienz/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf\n'}
+[10.149582] (-) TimerEvent: {}
+[10.182367] (final_project) CommandEnded: {'returncode': 0}
+[10.250488] (-) TimerEvent: {}
+[10.294884] (final_project) JobEnded: {'identifier': 'final_project', 'rc': 0}
+[10.295395] (-) EventReactorShutdown: {}

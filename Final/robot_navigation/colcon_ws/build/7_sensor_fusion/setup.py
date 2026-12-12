@@ -1,0 +1,1 @@
+/home/mienz/robot_navigation/colcon_ws/src/7_sensor_fusion/setup.py

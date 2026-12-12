@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: final-project
+Version: 0.0.0
+Summary: PCB robot (ESP32 micro-ROS) SLAM and Nav2 autonomous navigation
+Maintainer: mienz
+Maintainer-email: mienz@todo.todo
+License: Apache-2.0
+Provides-Extra: test
