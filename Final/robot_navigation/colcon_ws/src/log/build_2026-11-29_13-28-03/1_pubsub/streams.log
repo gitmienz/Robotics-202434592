@@ -1,0 +1,47 @@
+[0.808s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[0.982s] running egg_info
+[0.983s] creating ../build/1_pubsub/1_pubsub.egg-info
+[0.994s] writing ../build/1_pubsub/1_pubsub.egg-info/PKG-INFO
+[0.994s] writing dependency_links to ../build/1_pubsub/1_pubsub.egg-info/dependency_links.txt
+[0.994s] writing entry points to ../build/1_pubsub/1_pubsub.egg-info/entry_points.txt
+[0.994s] writing requirements to ../build/1_pubsub/1_pubsub.egg-info/requires.txt
+[0.994s] writing top-level names to ../build/1_pubsub/1_pubsub.egg-info/top_level.txt
+[0.994s] writing manifest file '../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[1.018s] reading manifest file '../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[1.018s] writing manifest file '../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[1.018s] running build
+[1.018s] running build_py
+[1.018s] creating /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build
+[1.018s] creating /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib
+[1.018s] creating /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub
+[1.019s] copying 1_pubsub/processor.py -> /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub
+[1.019s] copying 1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub
+[1.019s] copying 1_pubsub/__init__.py -> /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub
+[1.019s] copying 1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub
+[1.019s] running install
+[1.023s] running install_lib
+[1.035s] creating /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[1.035s] copying /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub/processor.py -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[1.035s] copying /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[1.035s] copying /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub/__init__.py -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[1.035s] copying /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build/lib/1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[1.035s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/processor.py to processor.cpython-312.pyc
+[1.036s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/listener.py to listener.cpython-312.pyc
+[1.036s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/__init__.py to __init__.cpython-312.pyc
+[1.036s] byte-compiling /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/talker.py to talker.cpython-312.pyc
+[1.036s] running install_data
+[1.036s] creating /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/ament_index
+[1.036s] creating /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/ament_index/resource_index
+[1.036s] creating /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/ament_index/resource_index/packages
+[1.036s] copying resource/1_pubsub -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/ament_index/resource_index/packages
+[1.036s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub
+[1.037s] creating /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/launch
+[1.037s] copying launch/my_launch.launch.py -> /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/share/1_pubsub/launch
+[1.037s] running install_egg_info
+[1.049s] Copying ../build/1_pubsub/1_pubsub.egg-info to /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info
+[1.049s] running install_scripts
+[1.131s] Installing listener script to /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/1_pubsub
+[1.131s] Installing processor script to /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/1_pubsub
+[1.131s] Installing talker script to /home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/1_pubsub
+[1.131s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/install.log'
+[1.150s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/src/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/src/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data

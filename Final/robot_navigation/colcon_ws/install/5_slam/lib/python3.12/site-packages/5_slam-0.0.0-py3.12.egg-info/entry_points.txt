@@ -1,0 +1,2 @@
+[console_scripts]
+random_motion = 5_slam.random_motion:main

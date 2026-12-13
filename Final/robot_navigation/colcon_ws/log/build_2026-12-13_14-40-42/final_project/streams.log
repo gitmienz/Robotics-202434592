@@ -1,0 +1,45 @@
+[0.449s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/final_project': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_project build --build-base /home/edu43/robot_navigation/colcon_ws/build/final_project/build install --record /home/edu43/robot_navigation/colcon_ws/build/final_project/install.log --install-scripts $base/lib/final_project --single-version-externally-managed install_data
+[0.598s] running egg_info
+[0.598s] creating ../../build/final_project/final_project.egg-info
+[0.611s] writing ../../build/final_project/final_project.egg-info/PKG-INFO
+[0.611s] writing dependency_links to ../../build/final_project/final_project.egg-info/dependency_links.txt
+[0.611s] writing entry points to ../../build/final_project/final_project.egg-info/entry_points.txt
+[0.611s] writing requirements to ../../build/final_project/final_project.egg-info/requires.txt
+[0.611s] writing top-level names to ../../build/final_project/final_project.egg-info/top_level.txt
+[0.611s] writing manifest file '../../build/final_project/final_project.egg-info/SOURCES.txt'
+[0.632s] reading manifest file '../../build/final_project/final_project.egg-info/SOURCES.txt'
+[0.632s] writing manifest file '../../build/final_project/final_project.egg-info/SOURCES.txt'
+[0.632s] running build
+[0.632s] running build_py
+[0.632s] creating /home/edu43/robot_navigation/colcon_ws/build/final_project/build
+[0.632s] creating /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib
+[0.632s] creating /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib/final_project
+[0.632s] copying final_project/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib/final_project
+[0.632s] copying final_project/odom_dynamic_tf.py -> /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib/final_project
+[0.632s] running install
+[0.636s] running install_lib
+[0.646s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project
+[0.646s] copying /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib/final_project/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project
+[0.646s] copying /home/edu43/robot_navigation/colcon_ws/build/final_project/build/lib/final_project/odom_dynamic_tf.py -> /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project
+[0.646s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project/__init__.py to __init__.cpython-312.pyc
+[0.646s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project/odom_dynamic_tf.py to odom_dynamic_tf.cpython-312.pyc
+[0.647s] running install_data
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/ament_index
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages
+[0.647s] copying resource/final_project -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/ament_index/resource_index/packages
+[0.647s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[0.647s] copying launch/pcb_robot_state_publisher.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[0.647s] copying launch/full_navigation.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[0.647s] copying launch/nav_bringup_final.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/config
+[0.647s] copying config/nav2_params.yaml -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/config
+[0.647s] creating /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf
+[0.647s] copying urdf/pcb_robot.urdf -> /home/edu43/robot_navigation/colcon_ws/install/final_project/share/final_project/urdf
+[0.647s] running install_egg_info
+[0.659s] Copying ../../build/final_project/final_project.egg-info to /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project-0.0.0-py3.12.egg-info
+[0.659s] running install_scripts
+[0.736s] Installing odom_dynamic_tf script to /home/edu43/robot_navigation/colcon_ws/install/final_project/lib/final_project
+[0.736s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/final_project/install.log'
+[0.754s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/final_project' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_project build --build-base /home/edu43/robot_navigation/colcon_ws/build/final_project/build install --record /home/edu43/robot_navigation/colcon_ws/build/final_project/install.log --install-scripts $base/lib/final_project --single-version-externally-managed install_data

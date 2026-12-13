@@ -1,0 +1,4 @@
+[console_scripts]
+simple_escape = 3_lidar.simple_escape:main
+simple_oa = 3_lidar.simple_oa:main
+simple_yaw = 3_lidar.simple_yaw_oa:main

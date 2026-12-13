@@ -1,0 +1,435 @@
+Command: /home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python /home/edu43/.espressif/v5.5.5/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/edu43/robot_navigation/firmware/esp32/build/pcb_robot_firmware.elf /home/edu43/robot_navigation/firmware/esp32/build/bootloader/bootloader.elf -m '/home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python' '/home/edu43/.espressif/v5.5.5/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15836
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (28) boot: ESP-IDF v5.5.5 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Dec 13 2026 13:28:53[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1e6b0h (124592) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002e6d8 vaddr=3ffb0000 size=01940h (  6464) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a2484h (664708) map[0m
+[0;32mI (361) esp_image: segment 3: paddr=000d24ac vaddr=3ffb1940 size=05a40h ( 23104) load[0m
+[0;32mI (370) esp_image: segment 4: paddr=000d7ef4 vaddr=40080000 size=196bch (104124) load[0m
+[0;32mI (411) esp_image: segment 5: paddr=000f15b8 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (424) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (424) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (443) cpu_start: Pro cpu start user code[0m
+[0;32mI (443) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (445) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     pcb_robot_firmware[0m
+[0;32mI (454) app_init: App version:      1[0m
+[0;32mI (457) app_init: Compile time:     Dec 13 2026 13:28:54[0m
+[0;32mI (462) app_init: ELF file SHA256:  8fff5b43f...[0m
+[0;32mI (467) app_init: ESP-IDF:          v5.5.5[0m
+[0;32mI (470) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (474) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (478) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (482) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (489) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (493) heap_init: At 3FFBFD38 len 000202C8 (128 KiB): DRAM[0m
+[0;32mI (499) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (504) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (510) heap_init: At 400996BC len 00006944 (26 KiB): IRAM[0m
+[0;33mW (516) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (528) spi_flash: detected chip: generic[0m
+[0;32mI (531) spi_flash: flash io: dio[0m
+[0;33mW (534) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (548) main_task: Started on CPU0[0m
+[0;32mI (548) main_task: Calling app_main()[0m
+[0;32mI (698) robot_mcu: IMU ready, gyro z bias = -0.0067 rad/s[0m
+[0;32mI (728) wifi_station_netif: ESP_WIFI_MODE_STA[0m
+[0;32mI (738) wifi:wifi driver task: 3ffcbe74, prio:23, stack:6656, core=0[0m
+[0;32mI (748) wifi:wifi firmware version: b9f67df[0m
+[0;32mI (748) wifi:wifi certification version: v7.0[0m
+[0;32mI (748) wifi:config NVS flash: enabled[0m
+[0;32mI (748) wifi:config nano formatting: disabled[0m
+[0;32mI (758) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (758) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (758) wifi:Init management short buffer num: 32[0m
+[0;32mI (768) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (768) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (778) wifi:Init static rx buffer num: 10[0m
+[0;32mI (778) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (788) wifi_init: rx ba win: 6[0m
+[0;32mI (788) wifi_init: accept mbox: 6[0m
+[0;32mI (788) wifi_init: tcpip mbox: 32[0m
+[0;32mI (788) wifi_init: udp mbox: 6[0m
+[0;32mI (798) wifi_init: tcp mbox: 6[0m
+[0;32mI (798) wifi_init: tcp tx win: 5760[0m
+[0;32mI (798) wifi_init: tcp rx win: 5760[0m
+[0;32mI (808) wifi_init: tcp mss: 1440[0m
+[0;32mI (808) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (808) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (818) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (828) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (908) wifi:mode : sta (ec:62:60:a9:a8:00)[0m
+[0;32mI (918) wifi:enable tsf[0m
+[0;32mI (918) wifi_station_netif: wifi_init_sta finished.[0m
+[0;32mI (928) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (928) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1018) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1028) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1058) wifi:connected with IPhome, aid = 19, channel 6, BW20, bssid = 1e:75:06:ea:3c:8a[0m
+[0;32mI (1058) wifi:security: WPA2-PSK, phy: bgn, rssi: -52, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (1068) wifi:pm start, type: 1[0m
+
+[0;32mI (1068) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1118) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1128) wifi:<ba-add>idx:0 (ifx:0, 1e:75:06:ea:3c:8a), tid:0, ssn:2440, winSize:64[0m
+[0;32mI (1128) wifi:<ba-add>idx:1 (ifx:0, 1e:75:06:ea:3c:8a), tid:2, ssn:3873, winSize:64[0m
+[0;32mI (1708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.0deg | pwm L=0 R=0[0m
+[0;32mI (2148) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (2148) wifi_station_netif: got ip:172.20.10.12[0m
+[0;32mI (2148) wifi_station_netif: connected to ap SSID:IPhome password:porn6974[0m
+[0;32mI (2158) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (2158) main_task: Returned from app_main()[0m
+[0;32mI (2708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.0deg | pwm L=0 R=0[0m
+[1;31mE (3378) robot_mcu: RCCHECK failed: rclc_node_init_default(&node, "robot_mcu", "", &support) (line 945)[0m
+[0;32mI (3708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (4708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (5708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (6708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (7708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15836
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (28) boot: ESP-IDF v5.5.5 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Dec 13 2026 13:28:53[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.0[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (36) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1e6b0h (124592) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0002e6d8 vaddr=3ffb0000 size=01940h (  6464) load[0m
+[0;32mI (132) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a2484h (664708) map[0m
+[0;32mI (361) esp_image: segment 3: paddr=000d24ac vaddr=3ffb1940 size=05a40h ( 23104) load[0m
+[0;32mI (369) esp_image: segment 4: paddr=000d7ef4 vaddr=40080000 size=196bch (104124) load[0m
+[0;32mI (411) esp_image: segment 5: paddr=000f15b8 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (424) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (424) boot: Disabling RNG early entropy source...[0m
+[0;32mI (435) cpu_start: Multicore app[0m
+[0;32mI (443) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (443) cpu_start: Pro cpu start user code[0m
+[0;32mI (443) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (445) app_init: Application information:[0m
+[0;32mI (449) app_init: Project name:     pcb_robot_firmware[0m
+[0;32mI (454) app_init: App version:      1[0m
+[0;32mI (457) app_init: Compile time:     Dec 13 2026 13:28:54[0m
+[0;32mI (462) app_init: ELF file SHA256:  8fff5b43f...[0m
+[0;32mI (466) app_init: ESP-IDF:          v5.5.5[0m
+[0;32mI (470) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (474) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (478) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (482) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (488) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (493) heap_init: At 3FFBFD38 len 000202C8 (128 KiB): DRAM[0m
+[0;32mI (499) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (504) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (509) heap_init: At 400996BC len 00006944 (26 KiB): IRAM[0m
+[0;33mW (516) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (528) spi_flash: detected chip: generic[0m
+[0;32mI (531) spi_flash: flash io: dio[0m
+[0;33mW (534) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (548) main_task: Started on CPU0[0m
+[0;32mI (548) main_task: Calling app_main()[0m
+[0;32mI (698) robot_mcu: IMU ready, gyro z bias = -0.0068 rad/s[0m
+[0;32mI (728) wifi_station_netif: ESP_WIFI_MODE_STA[0m
+[0;32mI (738) wifi:wifi driver task: 3ffcbe74, prio:23, stack:6656, core=0[0m
+[0;32mI (748) wifi:wifi firmware version: b9f67df[0m
+[0;32mI (748) wifi:wifi certification version: v7.0[0m
+[0;32mI (748) wifi:config NVS flash: enabled[0m
+[0;32mI (748) wifi:config nano formatting: disabled[0m
+[0;32mI (758) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (758) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (758) wifi:Init management short buffer num: 32[0m
+[0;32mI (768) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (768) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (778) wifi:Init static rx buffer num: 10[0m
+[0;32mI (778) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (788) wifi_init: rx ba win: 6[0m
+[0;32mI (788) wifi_init: accept mbox: 6[0m
+[0;32mI (788) wifi_init: tcpip mbox: 32[0m
+[0;32mI (788) wifi_init: udp mbox: 6[0m
+[0;32mI (798) wifi_init: tcp mbox: 6[0m
+[0;32mI (798) wifi_init: tcp tx win: 5760[0m
+[0;32mI (798) wifi_init: tcp rx win: 5760[0m
+[0;32mI (808) wifi_init: tcp mss: 1440[0m
+[0;32mI (808) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (808) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (818) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (828) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (918) wifi:mode : sta (ec:62:60:a9:a8:00)[0m
+[0;32mI (918) wifi:enable tsf[0m
+[0;32mI (918) wifi_station_netif: wifi_init_sta finished.[0m
+[0;32mI (1708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.0deg | pwm L=0 R=0[0m
+[0;32mI (2708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (3338) wifi_station_netif: retry to connect to the AP[0m
+[0;32mI (3338) wifi_station_netif: connect to the AP fail[0m
+[0;32mI (3378) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3378) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (3418) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3488) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3588) wifi:connected with IPhome, aid = 19, channel 6, BW20, bssid = 1e:75:06:ea:3c:8a[0m
+[0;32mI (3588) wifi:security: WPA2-PSK, phy: bgn, rssi: -78, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (3598) wifi:pm start, type: 1[0m
+
+[0;32mI (3598) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3608) wifi:<ba-add>idx:0 (ifx:0, 1e:75:06:ea:3c:8a), tid:0, ssn:3165, winSize:64[0m
+[0;32mI (3608) wifi:<ba-add>idx:1 (ifx:0, 1e:75:06:ea:3c:8a), tid:2, ssn:2514, winSize:64[0m
+[0;32mI (3678) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (4708) esp_netif_handlers: sta ip: 172.20.10.12, mask: 255.255.255.240, gw: 172.20.10.1[0m
+[0;32mI (4708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (4708) wifi_station_netif: got ip:172.20.10.12[0m
+[0;32mI (4718) wifi_station_netif: connected to ap SSID:IPhome password:porn6974[0m
+[0;32mI (4718) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (4728) main_task: Returned from app_main()[0m
+[0;32mI (5708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (6708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.1deg | pwm L=0 R=0[0m
+[0;32mI (7708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (8708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (8928) robot_mcu: micro-ROS ready: pub /scan /odom, sub /cmd_vel[0m
+[0;32mI (9708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (10708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (11708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (12708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (13708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (14708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (15708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (16708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (17708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.3deg | pwm L=0 R=0[0m
+[0;32mI (18708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (19708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (20708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (21708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (22708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (23708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (24708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.4deg | pwm L=0 R=0[0m
+[0;32mI (25708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (26708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (27708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (28708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (29708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (30708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.5deg | pwm L=0 R=0[0m
+[0;32mI (31708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.6deg | pwm L=0 R=0[0m
+[0;32mI (32708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.6deg | pwm L=0 R=0[0m
+[0;32mI (33708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.6deg | pwm L=0 R=0[0m
+[0;32mI (34708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.6deg | pwm L=0 R=0[0m
+[0;32mI (35708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.7deg | pwm L=0 R=0[0m
+[0;32mI (36708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.7deg | pwm L=0 R=0[0m
+[0;32mI (37708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.7deg | pwm L=0 R=0[0m
+[0;32mI (38708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.7deg | pwm L=0 R=0[0m
+[0;32mI (39708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.7deg | pwm L=0 R=0[0m
+[0;32mI (40708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (41708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (42708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (43708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (44708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (45708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.8deg | pwm L=0 R=0[0m
+[0;32mI (46708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (47708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (48708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (49708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (50708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (51708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.0deg | pwm L=0 R=0[0m
+[0;32mI (52708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.0deg | pwm L=0 R=0[0m
+[0;32mI (53708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.0deg | pwm L=0 R=0[0m
+[0;32mI (54708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.0deg | pwm L=0 R=0[0m
+[0;32mI (55708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.0deg | pwm L=0 R=0[0m
+[0;32mI (56708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.1deg | pwm L=0 R=0[0m
+[0;32mI (57708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.1deg | pwm L=0 R=0[0m
+[0;32mI (58708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.1deg | pwm L=0 R=0[0m
+[0;32mI (59708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.1deg | pwm L=0 R=0[0m
+[0;32mI (60708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (61708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (62708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (63708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (64708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (65708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (66708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (67708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (68708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (69708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (70708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (71708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (72708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (73708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (74708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (75708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (76708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (77708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (78708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (79708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (80708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (81708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (82708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (83708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (84708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (85708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (86708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (87708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (88708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.3deg | pwm L=0 R=0[0m
+[0;32mI (89708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.3deg | pwm L=0 R=0[0m
+[0;32mI (90708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.3deg | pwm L=0 R=0[0m
+[0;32mI (91708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.3deg | pwm L=0 R=0[0m
+[0;32mI (92708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.3deg | pwm L=0 R=0[0m
+[0;32mI (93708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.4deg | pwm L=0 R=0[0m
+[0;32mI (94708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.4deg | pwm L=0 R=0[0m
+[0;32mI (95708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.4deg | pwm L=0 R=0[0m
+[0;32mI (96708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.4deg | pwm L=0 R=0[0m
+[0;32mI (97708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (98708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (99708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (100708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (101708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (102708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.6deg | pwm L=0 R=0[0m
+[0;32mI (103708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.6deg | pwm L=0 R=0[0m
+[0;32mI (104708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-3.6deg | pwm L=0 R=0[0m
+[0;32mI (105708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (106708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (107708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.0deg | pwm L=0 R=0[0m
+[0;32mI (108708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (109708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (110708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (111708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (112708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.2deg | pwm L=0 R=0[0m
+[0;32mI (113708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (114708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (115708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (116708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-9.6deg | pwm L=0 R=0[0m
+[0;32mI (117708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-9.5deg | pwm L=0 R=0[0m
+[0;32mI (118708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-9.4deg | pwm L=0 R=0[0m
+[0;32mI (119708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-8.9deg | pwm L=0 R=0[0m
+[0;32mI (120708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-8.8deg | pwm L=0 R=0[0m
+[0;32mI (121708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-8.9deg | pwm L=0 R=0[0m
+[0;32mI (122708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-8.5deg | pwm L=0 R=0[0m
+[0;32mI (123708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-9.1deg | pwm L=0 R=0[0m
+[0;32mI (124708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-7.5deg | pwm L=0 R=0[0m
+[0;32mI (125708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-6.3deg | pwm L=0 R=0[0m
+[0;32mI (126708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-5.9deg | pwm L=0 R=0[0m
+[0;32mI (127708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-5.7deg | pwm L=0 R=0[0m
+[0;32mI (128708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-5.7deg | pwm L=0 R=0[0m
+[0;32mI (129708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-5.8deg | pwm L=0 R=0[0m
+[0;32mI (130708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-6.3deg | pwm L=0 R=0[0m
+[0;32mI (131708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-4.3deg | pwm L=0 R=0[0m
+[0;32mI (132708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=0.6deg | pwm L=0 R=0[0m
+[0;32mI (133708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=0.1deg | pwm L=0 R=0[0m
+[0;32mI (134708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-0.2deg | pwm L=0 R=0[0m
+[0;32mI (135708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=0.0deg | pwm L=0 R=0[0m
+[0;32mI (136708) robot_mcu: enc FL=0 FR=0 RL=0 RR=0 | odom x=0.00 y=0.00 th=-1.9deg | pwm L=0 R=0[0m
+[0;32mI (137708) robot_mcu: enc FL=5832 FR=-5788 RL=5522 RR=-5237 | odom x=0.00 y=-0.00 th=-3.7deg | pwm L=0 R=0[0m
+[0;32mI (138708) robot_mcu: enc FL=6094 FR=-6074 RL=5648 RR=-5314 | odom x=0.00 y=-0.00 th=-4.1deg | pwm L=0 R=0[0m
+[0;32mI (139708) robot_mcu: enc FL=9154 FR=-9079 RL=8590 RR=-8149 | odom x=0.00 y=-0.00 th=-3.7deg | pwm L=230 R=230[0m
+[0;32mI (140708) robot_mcu: enc FL=12272 FR=-12138 RL=11260 RR=-10632 | odom x=0.00 y=-0.00 th=-3.5deg | pwm L=0 R=0[0m
+[0;32mI (141708) robot_mcu: enc FL=12272 FR=-12138 RL=11260 RR=-10632 | odom x=0.00 y=-0.00 th=-3.7deg | pwm L=0 R=0[0m
+[0;32mI (142708) robot_mcu: enc FL=15330 FR=-15141 RL=14189 RR=-13463 | odom x=0.01 y=-0.00 th=-3.2deg | pwm L=230 R=230[0m
+[0;32mI (143708) robot_mcu: enc FL=18462 FR=-18238 RL=16838 RR=-15957 | odom x=0.01 y=-0.00 th=-5.7deg | pwm L=0 R=0[0m
+[0;32mI (144708) robot_mcu: enc FL=18462 FR=-18238 RL=16838 RR=-15957 | odom x=0.01 y=-0.00 th=-5.8deg | pwm L=0 R=0[0m
+[0;32mI (145708) robot_mcu: enc FL=18450 FR=-18248 RL=16827 RR=-15967 | odom x=0.01 y=-0.00 th=-5.8deg | pwm L=-94 R=97[0m
+[0;32mI (146708) robot_mcu: enc FL=17187 FR=-20624 RL=15399 RR=-18153 | odom x=-0.04 y=0.00 th=-5.9deg | pwm L=0 R=0[0m
+[0;32mI (147708) robot_mcu: enc FL=17187 FR=-20624 RL=15399 RR=-18153 | odom x=-0.04 y=0.00 th=-6.0deg | pwm L=0 R=0[0m
+[0;32mI (148708) robot_mcu: enc FL=18522 FR=-21952 RL=16676 RR=-19391 | odom x=-0.04 y=0.00 th=-6.0deg | pwm L=230 R=230[0m
+[0;32mI (149708) robot_mcu: enc FL=23394 FR=-26733 RL=20954 RR=-23504 | odom x=-0.04 y=0.00 th=-6.2deg | pwm L=0 R=0[0m
+[0;32mI (150708) robot_mcu: enc FL=23394 FR=-26733 RL=20954 RR=-23504 | odom x=-0.04 y=0.00 th=-6.3deg | pwm L=0 R=0[0m
+[0;32mI (151708) robot_mcu: enc FL=23394 FR=-26733 RL=20954 RR=-23504 | odom x=-0.04 y=0.00 th=-6.3deg | pwm L=0 R=0[0m
+[0;32mI (152708) robot_mcu: enc FL=23394 FR=-26733 RL=20954 RR=-23504 | odom x=-0.04 y=0.00 th=-6.8deg | pwm L=0 R=0[0m
+[0;32mI (153708) robot_mcu: enc FL=28212 FR=-31466 RL=25554 RR=-27965 | odom x=-0.03 y=0.00 th=-18.3deg | pwm L=0 R=0[0m
+[0;32mI (154708) robot_mcu: enc FL=29599 FR=-32872 RL=26535 RR=-28852 | odom x=-0.03 y=0.00 th=-0.9deg | pwm L=0 R=0[0m
+[0;32mI (155708) robot_mcu: enc FL=29599 FR=-32872 RL=26535 RR=-28852 | odom x=-0.03 y=0.00 th=-1.5deg | pwm L=0 R=0[0m
+[0;32mI (156708) robot_mcu: enc FL=29599 FR=-32872 RL=26535 RR=-28852 | odom x=-0.03 y=0.00 th=-2.3deg | pwm L=0 R=0[0m
+[0;32mI (157708) robot_mcu: enc FL=29599 FR=-32872 RL=26535 RR=-28852 | odom x=-0.03 y=0.00 th=-2.4deg | pwm L=0 R=0[0m
+[0;32mI (158708) robot_mcu: enc FL=33526 FR=-36727 RL=30290 RR=-32494 | odom x=-0.03 y=0.00 th=-2.1deg | pwm L=0 R=0[0m
+[0;32mI (159708) robot_mcu: enc FL=35844 FR=-39016 RL=32140 RR=-34176 | odom x=-0.03 y=0.00 th=-2.1deg | pwm L=0 R=0[0m
+[0;32mI (160708) robot_mcu: enc FL=35844 FR=-39016 RL=32140 RR=-34176 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (161708) robot_mcu: enc FL=35844 FR=-39016 RL=32140 RR=-34176 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (162708) robot_mcu: enc FL=35844 FR=-39016 RL=32140 RR=-34176 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (163708) robot_mcu: enc FL=35844 FR=-39016 RL=32140 RR=-34176 | odom x=-0.03 y=0.00 th=-2.4deg | pwm L=0 R=0[0m
+[0;32mI (164708) robot_mcu: enc FL=39763 FR=-42864 RL=35901 RR=-37803 | odom x=-0.03 y=0.00 th=-3.7deg | pwm L=0 R=0[0m
+[0;32mI (165708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.6deg | pwm L=0 R=0[0m
+[0;32mI (166708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.0deg | pwm L=0 R=0[0m
+[0;32mI (167708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.1deg | pwm L=0 R=0[0m
+[0;32mI (168708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.1deg | pwm L=0 R=0[0m
+[0;32mI (169708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (170708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (171708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (172708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.2deg | pwm L=0 R=0[0m
+[0;32mI (173708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.3deg | pwm L=0 R=0[0m
+[0;32mI (174708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.3deg | pwm L=0 R=0[0m
+[0;32mI (175708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.3deg | pwm L=0 R=0[0m
+[0;32mI (176708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.4deg | pwm L=0 R=0[0m
+[0;32mI (177708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.4deg | pwm L=0 R=0[0m
+[0;32mI (178708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.4deg | pwm L=0 R=0[0m
+[0;32mI (179708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.5deg | pwm L=0 R=0[0m
+[0;32mI (180708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.5deg | pwm L=0 R=0[0m
+[0;32mI (181708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.5deg | pwm L=0 R=0[0m
+[0;32mI (182708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.5deg | pwm L=0 R=0[0m
+[0;32mI (183708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.5deg | pwm L=0 R=0[0m
+[0;32mI (184708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.6deg | pwm L=0 R=0[0m
+[0;32mI (185708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.6deg | pwm L=0 R=0[0m
+[0;32mI (186708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.6deg | pwm L=0 R=0[0m
+[0;32mI (187708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.6deg | pwm L=0 R=0[0m
+[0;32mI (188708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.6deg | pwm L=0 R=0[0m
+[0;32mI (189708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (190708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (191708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (192708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.7deg | pwm L=0 R=0[0m
+[0;32mI (193708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (194708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (195708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (196708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.8deg | pwm L=0 R=0[0m
+[0;32mI (197708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (198708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (199708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (200708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (201708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-2.9deg | pwm L=0 R=0[0m
+[0;32mI (202708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (203708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (204708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (205708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (206708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.0deg | pwm L=0 R=0[0m
+[0;32mI (207708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (208708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (209708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (210708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (211708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.1deg | pwm L=0 R=0[0m
+[0;32mI (212708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.2deg | pwm L=0 R=0[0m
+[0;32mI (213708) robot_mcu: enc FL=42105 FR=-45150 RL=37761 RR=-39467 | odom x=-0.03 y=0.00 th=-3.7deg | pwm L=0 R=0[0m

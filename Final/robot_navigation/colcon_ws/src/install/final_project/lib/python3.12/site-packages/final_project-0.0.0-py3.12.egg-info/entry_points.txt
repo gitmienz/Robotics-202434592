@@ -1,0 +1,2 @@
+[console_scripts]
+odom_dynamic_tf = final_project.odom_dynamic_tf:main

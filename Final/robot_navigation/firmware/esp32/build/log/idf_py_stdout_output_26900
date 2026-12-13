@@ -1,0 +1,31 @@
+Command: ninja all
+[0/2] Re-checking globbed directories...
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /home/edu43/robot_navigation/firmware/esp32/build/bootloader/esp-idf/esptool_py && /home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python /home/edu43/.espressif/v5.5.5/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/edu43/robot_navigation/firmware/esp32/build/bootloader/bootloader.bin
+Bootloader binary size 0x6610 bytes. 0x9f0 bytes (9%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/main.cpp.obj
+/home/edu43/robot_navigation/firmware/esp32/main/main.cpp: In function 'void {anonymous}::micro_ros_task(void*)':
+/home/edu43/robot_navigation/firmware/esp32/main/main.cpp:961:36: warning: 'rcl_ret_t rclc_timer_init_default(rcl_timer_t*, rclc_support_t*, uint64_t, rcl_timer_callback_t)' is deprecated: Call rclc_timer_init_default2 instead [-Wdeprecated-declarations]
+  961 |     RCCHECK(rclc_timer_init_default(&odom_timer, &support, RCL_MS_TO_NS(50), odom_timer_callback));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/edu43/robot_navigation/firmware/esp32/main/main.cpp:268:25: note: in definition of macro 'RCCHECK'
+  268 |         rcl_ret_t rc = (fn);                  \
+      |                         ^~
+In file included from /home/edu43/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/include/rclc/rclc.h:32,
+                 from /home/edu43/robot_navigation/firmware/esp32/main/main.cpp:44:
+/home/edu43/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/include/rclc/timer.h:63:1: note: declared here
+   63 | rclc_timer_init_default(
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+[5/10] Linking C static library esp-idf/main/libmain.a
+[6/10] Generating esp-idf/esp_system/ld/sections.ld
+[7/10] Linking CXX executable pcb_robot_firmware.elf
+[8/10] Generating binary image from built executable
+esptool.py v4.14.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/edu43/robot_navigation/firmware/esp32/build/pcb_robot_firmware.bin
+[9/10] cd /home/edu43/robot_navigation/firmware/esp32/build/esp-idf/esptool_py && /home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python /home/edu43/.espressif/v5.5.5/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/edu43/robot_navigation/firmware/esp32/build/partition_table/partition-table.bin /home/edu43/robot_navigation/firmware/esp32/build/pcb_robot_firmware.bin
+pcb_robot_firmware.bin binary size 0xe1610 bytes. Smallest app partition is 0x100000 bytes. 0x1e9f0 bytes (12%) free.

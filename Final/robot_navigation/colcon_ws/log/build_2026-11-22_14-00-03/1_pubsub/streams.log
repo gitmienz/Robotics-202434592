@@ -1,0 +1,31 @@
+[0.517s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[0.700s] running egg_info
+[0.711s] writing ../../build/1_pubsub/1_pubsub.egg-info/PKG-INFO
+[0.712s] writing dependency_links to ../../build/1_pubsub/1_pubsub.egg-info/dependency_links.txt
+[0.712s] writing entry points to ../../build/1_pubsub/1_pubsub.egg-info/entry_points.txt
+[0.712s] writing requirements to ../../build/1_pubsub/1_pubsub.egg-info/requires.txt
+[0.712s] writing top-level names to ../../build/1_pubsub/1_pubsub.egg-info/top_level.txt
+[0.735s] reading manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[0.736s] writing manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[0.736s] running build
+[0.736s] running build_py
+[0.736s] copying 1_pubsub/processor.py -> /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub
+[0.736s] copying 1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub
+[0.737s] copying 1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub
+[0.737s] running install
+[0.741s] running install_lib
+[0.753s] copying /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub/processor.py -> /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[0.753s] copying /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub/listener.py -> /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[0.753s] copying /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build/lib/1_pubsub/talker.py -> /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub
+[0.753s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/processor.py to processor.cpython-312.pyc
+[0.754s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/listener.py to listener.cpython-312.pyc
+[0.754s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub/talker.py to talker.cpython-312.pyc
+[0.754s] running install_data
+[0.755s] running install_egg_info
+[0.767s] removing '/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info' (and everything under it)
+[0.768s] Copying ../../build/1_pubsub/1_pubsub.egg-info to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages/1_pubsub-0.0.0-py3.12.egg-info
+[0.768s] running install_scripts
+[0.853s] Installing listener script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+[0.853s] Installing talker script to /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/1_pubsub
+[0.853s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log'
+[0.870s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data

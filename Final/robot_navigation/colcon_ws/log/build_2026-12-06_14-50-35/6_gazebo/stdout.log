@@ -1,0 +1,17 @@
+running egg_info
+writing ../../build/6_gazebo/6_gazebo.egg-info/PKG-INFO
+writing dependency_links to ../../build/6_gazebo/6_gazebo.egg-info/dependency_links.txt
+writing requirements to ../../build/6_gazebo/6_gazebo.egg-info/requires.txt
+writing top-level names to ../../build/6_gazebo/6_gazebo.egg-info/top_level.txt
+reading manifest file '../../build/6_gazebo/6_gazebo.egg-info/SOURCES.txt'
+writing manifest file '../../build/6_gazebo/6_gazebo.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages/6_gazebo-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/6_gazebo/6_gazebo.egg-info to /home/edu43/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages/6_gazebo-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/6_gazebo/install.log'

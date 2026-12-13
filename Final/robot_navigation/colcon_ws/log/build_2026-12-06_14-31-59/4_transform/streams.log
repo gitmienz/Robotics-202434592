@@ -1,0 +1,24 @@
+[1.723s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/4_transform': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/4_transform build --build-base /home/edu43/robot_navigation/colcon_ws/build/4_transform/build install --record /home/edu43/robot_navigation/colcon_ws/build/4_transform/install.log --install-scripts $base/lib/4_transform --single-version-externally-managed install_data
+[1.902s] running egg_info
+[1.914s] writing ../../build/4_transform/4_transform.egg-info/PKG-INFO
+[1.917s] writing dependency_links to ../../build/4_transform/4_transform.egg-info/dependency_links.txt
+[1.917s] writing entry points to ../../build/4_transform/4_transform.egg-info/entry_points.txt
+[1.917s] writing requirements to ../../build/4_transform/4_transform.egg-info/requires.txt
+[1.917s] writing top-level names to ../../build/4_transform/4_transform.egg-info/top_level.txt
+[1.941s] reading manifest file '../../build/4_transform/4_transform.egg-info/SOURCES.txt'
+[1.942s] writing manifest file '../../build/4_transform/4_transform.egg-info/SOURCES.txt'
+[1.942s] running build
+[1.942s] running build_py
+[1.943s] running install
+[1.947s] running install_lib
+[1.960s] running install_data
+[1.960s] running install_egg_info
+[1.973s] removing '/home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform-0.0.0-py3.12.egg-info' (and everything under it)
+[1.973s] Copying ../../build/4_transform/4_transform.egg-info to /home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform-0.0.0-py3.12.egg-info
+[1.974s] running install_scripts
+[2.058s] Installing lidar_mappper script to /home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.058s] Installing tf_dynamic script to /home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.058s] Installing tf_listener script to /home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.058s] Installing tf_static script to /home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[2.058s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/4_transform/install.log'
+[2.080s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/4_transform' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/4_transform build --build-base /home/edu43/robot_navigation/colcon_ws/build/4_transform/build install --record /home/edu43/robot_navigation/colcon_ws/build/4_transform/install.log --install-scripts $base/lib/4_transform --single-version-externally-managed install_data

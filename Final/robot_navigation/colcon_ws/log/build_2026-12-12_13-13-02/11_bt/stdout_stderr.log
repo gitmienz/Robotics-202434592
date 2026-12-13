@@ -1,0 +1,43 @@
+running egg_info
+creating ../../build/11_bt/11_bt.egg-info
+writing ../../build/11_bt/11_bt.egg-info/PKG-INFO
+writing dependency_links to ../../build/11_bt/11_bt.egg-info/dependency_links.txt
+writing requirements to ../../build/11_bt/11_bt.egg-info/requires.txt
+writing top-level names to ../../build/11_bt/11_bt.egg-info/top_level.txt
+writing manifest file '../../build/11_bt/11_bt.egg-info/SOURCES.txt'
+reading manifest file '../../build/11_bt/11_bt.egg-info/SOURCES.txt'
+writing manifest file '../../build/11_bt/11_bt.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/edu43/robot_navigation/colcon_ws/build/11_bt/build
+creating /home/edu43/robot_navigation/colcon_ws/build/11_bt/build/lib
+creating /home/edu43/robot_navigation/colcon_ws/build/11_bt/build/lib/11_bt
+copying 11_bt/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/11_bt/build/lib/11_bt
+running install
+running install_lib
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11_bt
+copying /home/edu43/robot_navigation/colcon_ws/build/11_bt/build/lib/11_bt/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11_bt
+byte-compiling /home/edu43/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11_bt/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/ament_index
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+copying resource/11_bt -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/ament_index/resource_index/packages
+copying package.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+copying launch/nav_bringup_bt.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/launch
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+copying config/nav2_params.yaml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/config
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+copying behavior_trees/original/navigate_to_pose_w_replanning_and_recovery.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+copying behavior_trees/original/navigate_through_poses_w_replanning_and_recovery.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+copying behavior_trees/original/nav2_tree_nodes.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/original
+creating /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+copying behavior_trees/edit/nav_thru.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+copying behavior_trees/edit/nav_to.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+copying behavior_trees/edit/nav2_tree_nodes.xml -> /home/edu43/robot_navigation/colcon_ws/install/11_bt/share/11_bt/behavior_trees/edit
+running install_egg_info
+Copying ../../build/11_bt/11_bt.egg-info to /home/edu43/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages/11_bt-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/11_bt/install.log'

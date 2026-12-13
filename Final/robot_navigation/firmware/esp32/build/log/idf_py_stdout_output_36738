@@ -1,0 +1,22 @@
+Command: ninja flash
+[0/2] Re-checking globbed directories...
+[1/6] cd /home/edu43/robot_navigation/firmware/esp32/build/esp-idf/esptool_py && /home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python /home/edu43/.espressif/v5.5.5/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/edu43/robot_navigation/firmware/esp32/build/partition_table/partition-table.bin /home/edu43/robot_navigation/firmware/esp32/build/pcb_robot_firmware.bin
+pcb_robot_firmware.bin binary size 0xe1600 bytes. Smallest app partition is 0x100000 bytes. 0x1ea00 bytes (12%) free.
+[2/6] Performing build step for 'bootloader'
+[1/1] cd /home/edu43/robot_navigation/firmware/esp32/build/bootloader/esp-idf/esptool_py && /home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python /home/edu43/.espressif/v5.5.5/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/edu43/robot_navigation/firmware/esp32/build/bootloader/bootloader.bin
+Bootloader binary size 0x6610 bytes. 0x9f0 bytes (9%) free.
+[3/6] No install step for 'bootloader'
+[4/6] Completed 'bootloader'
+[4/6] cd /home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/edu43/.espressif/v5.5.5/esp-idf -D "SERIAL_TOOL=/home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python;;/home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/edu43/robot_navigation/firmware/esp32/build -P /home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 pcb_robot_firmware.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.14.0
+Serial port /dev/ttyUSB0
+
+A fatal error occurred: Could not open /dev/ttyUSB0, the port is busy or doesn't exist.
+([Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such file or directory: '/dev/ttyUSB0')
+
+Hint: Check if the port is correct and ESP connected
+
+FAILED: CMakeFiles/flash /home/edu43/robot_navigation/firmware/esp32/build/CMakeFiles/flash 
+cd /home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/edu43/.espressif/v5.5.5/esp-idf -D "SERIAL_TOOL=/home/edu43/.espressif/tools/python/v5.5.5/venv/bin/python;;/home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/edu43/robot_navigation/firmware/esp32/build -P /home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py/run_serial_tool.cmake
+ninja: build stopped: subcommand failed.

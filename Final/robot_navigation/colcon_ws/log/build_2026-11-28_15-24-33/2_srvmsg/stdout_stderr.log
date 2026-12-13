@@ -1,0 +1,25 @@
+running egg_info
+writing ../../build/2_srvmsg/2_srvmsg.egg-info/PKG-INFO
+writing dependency_links to ../../build/2_srvmsg/2_srvmsg.egg-info/dependency_links.txt
+writing entry points to ../../build/2_srvmsg/2_srvmsg.egg-info/entry_points.txt
+writing requirements to ../../build/2_srvmsg/2_srvmsg.egg-info/requires.txt
+writing top-level names to ../../build/2_srvmsg/2_srvmsg.egg-info/top_level.txt
+reading manifest file '../../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+writing manifest file '../../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying 2_srvmsg/move_robot_client.py -> /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib/2_srvmsg
+running install
+running install_lib
+copying /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib/2_srvmsg/move_robot_client.py -> /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg
+byte-compiling /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg/move_robot_client.py to move_robot_client.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/2_srvmsg/2_srvmsg.egg-info to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing add_ints_client script to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing add_ints_server script to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing move_robot_client script to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+Installing move_robot_server script to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/2_srvmsg
+writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/install.log'

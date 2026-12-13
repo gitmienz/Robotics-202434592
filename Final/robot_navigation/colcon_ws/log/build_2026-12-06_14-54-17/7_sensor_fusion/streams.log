@@ -1,0 +1,19 @@
+[1.740s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/7_sensor_fusion': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/7_sensor_fusion build --build-base /home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/build install --record /home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/install.log --install-scripts $base/lib/7_sensor_fusion --single-version-externally-managed install_data
+[1.949s] running egg_info
+[1.962s] writing ../../build/7_sensor_fusion/7_sensor_fusion.egg-info/PKG-INFO
+[1.962s] writing dependency_links to ../../build/7_sensor_fusion/7_sensor_fusion.egg-info/dependency_links.txt
+[1.962s] writing requirements to ../../build/7_sensor_fusion/7_sensor_fusion.egg-info/requires.txt
+[1.962s] writing top-level names to ../../build/7_sensor_fusion/7_sensor_fusion.egg-info/top_level.txt
+[1.990s] reading manifest file '../../build/7_sensor_fusion/7_sensor_fusion.egg-info/SOURCES.txt'
+[1.991s] writing manifest file '../../build/7_sensor_fusion/7_sensor_fusion.egg-info/SOURCES.txt'
+[1.991s] running build
+[1.991s] running build_py
+[1.991s] running install
+[1.996s] running install_lib
+[2.018s] running install_data
+[2.018s] running install_egg_info
+[2.033s] removing '/home/edu43/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages/7_sensor_fusion-0.0.0-py3.12.egg-info' (and everything under it)
+[2.033s] Copying ../../build/7_sensor_fusion/7_sensor_fusion.egg-info to /home/edu43/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages/7_sensor_fusion-0.0.0-py3.12.egg-info
+[2.034s] running install_scripts
+[2.133s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/install.log'
+[2.156s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/7_sensor_fusion' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/7_sensor_fusion build --build-base /home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/build install --record /home/edu43/robot_navigation/colcon_ws/build/7_sensor_fusion/install.log --install-scripts $base/lib/7_sensor_fusion --single-version-externally-managed install_data

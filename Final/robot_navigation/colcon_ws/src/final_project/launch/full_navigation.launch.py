@@ -1,16 +1,4 @@
-"""실제 PCB 로봇 자율주행을 단일 명령어로 실행한다.
 
-실행되는 것:
-  1. micro_ros_agent (udp4, 8888)   : ESP32 <-> ROS2 연결 (/scan, /odom, /cmd_vel)
-  2. pcb_robot_state_publisher      : base_footprint -> base_link -> base_scan 고정 TF
-  3. odom_dynamic_tf                : /odom -> odom -> base_footprint TF
-  4. nav_bringup_final              : Nav2 (+ slam:=True 이면 slam_toolbox, 아니면 map_server + AMCL)
-  5. rviz2                          : final_config.rviz
-
-사용 예:
-  맵핑   : ros2 launch final_project full_navigation.launch.py slam:=True
-  자율주행: ros2 launch final_project full_navigation.launch.py map:=$HOME/robot_navigation/colcon_ws/map/final_map.yaml
-"""
 
 import os
 
@@ -53,7 +41,7 @@ def generate_launch_description():
             'rviz_config', default_value=os.path.join(workspace_dir, 'rviz', 'final_config.rviz'),
             description='RViz 설정 파일'),
         DeclareLaunchArgument(
-            'agent', default_value='true',
+            'agent', default_value='false',
             description='micro_ros_agent를 함께 실행할지 여부'),
         DeclareLaunchArgument(
             'agent_port', default_value='8888',

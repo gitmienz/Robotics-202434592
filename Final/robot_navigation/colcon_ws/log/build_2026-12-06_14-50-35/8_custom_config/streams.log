@@ -1,0 +1,19 @@
+[1.639s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/8_custom_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/8_custom_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/8_custom_config build --build-base /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build install --record /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/install.log --install-scripts $base/lib/8_custom_config --single-version-externally-managed install_data
+[1.847s] running egg_info
+[1.861s] writing ../../build/8_custom_config/8_custom_config.egg-info/PKG-INFO
+[1.861s] writing dependency_links to ../../build/8_custom_config/8_custom_config.egg-info/dependency_links.txt
+[1.861s] writing requirements to ../../build/8_custom_config/8_custom_config.egg-info/requires.txt
+[1.861s] writing top-level names to ../../build/8_custom_config/8_custom_config.egg-info/top_level.txt
+[1.891s] reading manifest file '../../build/8_custom_config/8_custom_config.egg-info/SOURCES.txt'
+[1.892s] writing manifest file '../../build/8_custom_config/8_custom_config.egg-info/SOURCES.txt'
+[1.892s] running build
+[1.892s] running build_py
+[1.892s] running install
+[1.897s] running install_lib
+[1.913s] running install_data
+[1.913s] running install_egg_info
+[1.926s] removing '/home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config-0.0.0-py3.12.egg-info' (and everything under it)
+[1.927s] Copying ../../build/8_custom_config/8_custom_config.egg-info to /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config-0.0.0-py3.12.egg-info
+[1.927s] running install_scripts
+[2.022s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/8_custom_config/install.log'
+[2.058s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/8_custom_config' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/8_custom_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/8_custom_config build --build-base /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build install --record /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/install.log --install-scripts $base/lib/8_custom_config --single-version-externally-managed install_data

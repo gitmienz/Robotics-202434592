@@ -1,0 +1,44 @@
+[1.775s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/8_custom_config': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/8_custom_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/8_custom_config build --build-base /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build install --record /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/install.log --install-scripts $base/lib/8_custom_config --single-version-externally-managed install_data
+[2.059s] running egg_info
+[2.059s] creating ../../build/8_custom_config/8_custom_config.egg-info
+[2.071s] writing ../../build/8_custom_config/8_custom_config.egg-info/PKG-INFO
+[2.072s] writing dependency_links to ../../build/8_custom_config/8_custom_config.egg-info/dependency_links.txt
+[2.072s] writing requirements to ../../build/8_custom_config/8_custom_config.egg-info/requires.txt
+[2.072s] writing top-level names to ../../build/8_custom_config/8_custom_config.egg-info/top_level.txt
+[2.072s] writing manifest file '../../build/8_custom_config/8_custom_config.egg-info/SOURCES.txt'
+[2.096s] reading manifest file '../../build/8_custom_config/8_custom_config.egg-info/SOURCES.txt'
+[2.097s] writing manifest file '../../build/8_custom_config/8_custom_config.egg-info/SOURCES.txt'
+[2.097s] running build
+[2.097s] running build_py
+[2.098s] creating /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build
+[2.098s] creating /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build/lib
+[2.098s] creating /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build/lib/8_custom_config
+[2.098s] copying 8_custom_config/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build/lib/8_custom_config
+[2.098s] running install
+[2.101s] running install_lib
+[2.114s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config
+[2.114s] copying /home/edu43/robot_navigation/colcon_ws/build/8_custom_config/build/lib/8_custom_config/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config
+[2.114s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config/__init__.py to __init__.cpython-312.pyc
+[2.114s] running install_data
+[2.114s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index
+[2.114s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index
+[2.114s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index/packages
+[2.114s] copying resource/8_custom_config -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/ament_index/resource_index/packages
+[2.115s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config
+[2.115s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[2.115s] copying launch/my_world_edit.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[2.115s] copying launch/custom_slam.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[2.115s] copying launch/online_async_custom.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[2.115s] copying launch/spawn_my_burger.launch.py -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/launch
+[2.115s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[2.115s] copying config/turtlebot3_burger_bridge.yaml -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[2.115s] copying config/mapper_params_online_async.yaml -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/config
+[2.115s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models
+[2.115s] creating /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[2.115s] copying models/turtlebot3_burger/model.sdf -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[2.115s] copying models/turtlebot3_burger/model.config -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[2.115s] copying models/turtlebot3_burger/model-1_4.sdf -> /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/share/8_custom_config/models/turtlebot3_burger
+[2.116s] running install_egg_info
+[2.128s] Copying ../../build/8_custom_config/8_custom_config.egg-info to /home/edu43/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages/8_custom_config-0.0.0-py3.12.egg-info
+[2.128s] running install_scripts
+[2.211s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/8_custom_config/install.log'

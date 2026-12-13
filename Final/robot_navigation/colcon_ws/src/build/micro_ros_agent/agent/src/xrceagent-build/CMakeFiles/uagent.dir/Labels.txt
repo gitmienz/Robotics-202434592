@@ -1,0 +1,13 @@
+# Target labels
+ uagent
+# Source files and their labels
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/uagent
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/uagent.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/uagent-complete.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-build.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-configure.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-download.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-install.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-mkdir.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-patch.rule
+/home/edu43/robot_navigation/colcon_ws/src/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/src/uagent-stamp/uagent-update.rule

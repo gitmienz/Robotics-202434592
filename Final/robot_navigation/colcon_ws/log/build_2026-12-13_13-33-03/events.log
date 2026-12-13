@@ -1,0 +1,173 @@
+[0.000000] (-) TimerEvent: {}
+[0.000129] (-) JobUnselected: {'identifier': 'drive_base_msgs'}
+[0.000158] (-) JobUnselected: {'identifier': 'micro_ros_agent'}
+[0.000179] (-) JobUnselected: {'identifier': 'micro_ros_msgs'}
+[0.000197] (micro_ros_setup) JobQueued: {'identifier': 'micro_ros_setup', 'dependencies': OrderedDict()}
+[0.000226] (micro_ros_setup) JobStarted: {'identifier': 'micro_ros_setup'}
+[0.001599] (micro_ros_setup) JobProgress: {'identifier': 'micro_ros_setup', 'progress': 'cmake'}
+[0.001773] (micro_ros_setup) JobProgress: {'identifier': 'micro_ros_setup', 'progress': 'build'}
+[0.002092] (micro_ros_setup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/edu43/robot_navigation/colcon_ws/build/micro_ros_setup', '--', '-j16', '-l16'], 'cwd': '/home/edu43/robot_navigation/colcon_ws/build/micro_ros_setup', 'env': OrderedDict({'IDF_COMPONENT_LOCAL_STORAGE_URL': 'file:///home/edu43/.espressif/tools', 'IDF_PYTHON_ENV_PATH': '/home/edu43/.espressif/tools/python/v5.5.5/venv', 'PWD': '/home/edu43/robot_navigation/colcon_ws', 'IDF_PATH': '/home/edu43/.espressif/v5.5.5/esp-idf', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UC63Z3', 'OPENOCD_SCRIPTS': '/home/edu43/.espressif/tools/openocd-esp32/v0.12.0-esp32-20260424/openocd-esp32/share/openocd/scripts', 'HOME': '/home/edu43', 'ESP_IDF_VERSION': '5.5', 'VIRTUAL_ENV': '/home/edu43/.espressif/tools/python/v5.5.5/venv', 'TERM': 'xterm-256color', 'USER': 'edu43', 'DISPLAY': ':0', 'SHLVL': '1', 'VIRTUAL_ENV_PROMPT': '(venv) ', 'PS1': '(venv) ', 'PATH': '/home/edu43/.local/bin:/home/edu43/.espressif/v5.5.5/esp-idf/tools:/home/edu43/.espressif/tools/python/v5.5.5/venv/bin:/home/edu43/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/home/edu43/.espressif/tools/esp-rom-elfs/20241011/:/home/edu43/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/home/edu43/.espressif/tools/ninja/1.12.1/:/home/edu43/.espressif/tools/openocd-esp32/v0.12.0-esp32-20260424/openocd-esp32/bin:/home/edu43/.espressif/tools/xtensa-esp-elf-gdb/17.1_20260402/xtensa-esp-elf-gdb/bin:/home/edu43/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin:/home/edu43/.espressif/tools/python/v5.5.5/venv/bin:/home/edu43/.espressif/tools/shims/v5.5.5:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'IDF_VERSION': '5.5.5', 'IDF_TOOLS_PATH': '/home/edu43/.espressif/tools', 'ESP_ROM_ELF_DIR': '/home/edu43/.espressif/tools/esp-rom-elfs/20241011/', 'OLDPWD': '/home/edu43/robot_navigation/colcon_ws', '_': '/home/edu43/.espressif/tools/python/v5.5.5/venv/bin/colcon', 'LC_CTYPE': 'C.UTF-8', 'COLCON': '1'}), 'shell': False}
+[0.026677] (micro_ros_setup) CommandEnded: {'returncode': 0}
+[0.026956] (micro_ros_setup) JobProgress: {'identifier': 'micro_ros_setup', 'progress': 'install'}
+[0.031987] (micro_ros_setup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/edu43/robot_navigation/colcon_ws/build/micro_ros_setup'], 'cwd': '/home/edu43/robot_navigation/colcon_ws/build/micro_ros_setup', 'env': OrderedDict({'IDF_COMPONENT_LOCAL_STORAGE_URL': 'file:///home/edu43/.espressif/tools', 'IDF_PYTHON_ENV_PATH': '/home/edu43/.espressif/tools/python/v5.5.5/venv', 'PWD': '/home/edu43/robot_navigation/colcon_ws', 'IDF_PATH': '/home/edu43/.espressif/v5.5.5/esp-idf', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.UC63Z3', 'OPENOCD_SCRIPTS': '/home/edu43/.espressif/tools/openocd-esp32/v0.12.0-esp32-20260424/openocd-esp32/share/openocd/scripts', 'HOME': '/home/edu43', 'ESP_IDF_VERSION': '5.5', 'VIRTUAL_ENV': '/home/edu43/.espressif/tools/python/v5.5.5/venv', 'TERM': 'xterm-256color', 'USER': 'edu43', 'DISPLAY': ':0', 'SHLVL': '1', 'VIRTUAL_ENV_PROMPT': '(venv) ', 'PS1': '(venv) ', 'PATH': '/home/edu43/.local/bin:/home/edu43/.espressif/v5.5.5/esp-idf/tools:/home/edu43/.espressif/tools/python/v5.5.5/venv/bin:/home/edu43/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/home/edu43/.espressif/tools/esp-rom-elfs/20241011/:/home/edu43/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/home/edu43/.espressif/tools/ninja/1.12.1/:/home/edu43/.espressif/tools/openocd-esp32/v0.12.0-esp32-20260424/openocd-esp32/bin:/home/edu43/.espressif/tools/xtensa-esp-elf-gdb/17.1_20260402/xtensa-esp-elf-gdb/bin:/home/edu43/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20260121/xtensa-esp-elf/bin:/home/edu43/.espressif/tools/python/v5.5.5/venv/bin:/home/edu43/.espressif/tools/shims/v5.5.5:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'IDF_VERSION': '5.5.5', 'IDF_TOOLS_PATH': '/home/edu43/.espressif/tools', 'ESP_ROM_ELF_DIR': '/home/edu43/.espressif/tools/esp-rom-elfs/20241011/', 'OLDPWD': '/home/edu43/robot_navigation/colcon_ws', '_': '/home/edu43/.espressif/tools/python/v5.5.5/venv/bin/colcon', 'LC_CTYPE': 'C.UTF-8', 'COLCON': '1'}), 'shell': False}
+[0.037011] (micro_ros_setup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.037164] (micro_ros_setup) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.037270] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/ament_index/resource_index/package_run_dependencies/micro_ros_setup\n'}
+[0.037365] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/ament_index/resource_index/parent_prefix_path/micro_ros_setup\n'}
+[0.037453] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/environment/ament_prefix_path.sh\n'}
+[0.037554] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/environment/ament_prefix_path.dsv\n'}
+[0.037637] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/environment/path.sh\n'}
+[0.037734] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/environment/path.dsv\n'}
+[0.037827] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.bash\n'}
+[0.037912] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.sh\n'}
+[0.037985] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.zsh\n'}
+[0.038058] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/local_setup.dsv\n'}
+[0.038131] (micro_ros_setup) StdoutLine: {'line': b'-- Symlinking: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv\n'}
+[0.041858] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/ament_index/resource_index/packages/micro_ros_setup\n'}
+[0.041970] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/cmake/micro_ros_setupConfig.cmake\n'}
+[0.042060] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/cmake/micro_ros_setupConfig-version.cmake\n'}
+[0.042149] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/share/micro_ros_setup/package.xml\n'}
+[0.042256] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/create_ws.sh\n'}
+[0.042353] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/create_agent_ws.sh\n'}
+[0.042455] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/create_firmware_ws.sh\n'}
+[0.042579] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/configure_firmware.sh\n'}
+[0.042795] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/flash_firmware.sh\n'}
+[0.042980] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/build_firmware.sh\n'}
+[0.043197] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/build_agent.sh\n'}
+[0.043418] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/yaml_filter.py\n'}
+[0.043592] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/clean_env.sh\n'}
+[0.043665] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date symlink: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/lib/micro_ros_setup/component\n'}
+[0.043755] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config\n'}
+[0.043841] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host\n'}
+[0.043900] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic\n'}
+[0.043980] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/create.sh\n'}
+[0.044016] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/build.sh\n'}
+[0.044047] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/client_host_packages.repos\n'}
+[0.044078] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/package.xml\n'}
+[0.044107] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/flash.sh\n'}
+[0.044142] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/generic/client-host-colcon.meta\n'}
+[0.044171] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/dev_ros2_packages.txt\n'}
+[0.044203] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/client_ros2_packages.txt\n'}
+[0.044232] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/host/dev_uros_packages.repos\n'}
+[0.044262] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr\n'}
+[0.044293] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic\n'}
+[0.044323] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/create.sh\n'}
+[0.044354] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/configure.sh\n'}
+[0.044407] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/supported_platforms\n'}
+[0.044450] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/board.repos\n'}
+[0.044483] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/build.sh\n'}
+[0.044519] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/client_uros_packages.repos\n'}
+[0.044560] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/package.xml\n'}
+[0.044590] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/flash.sh\n'}
+[0.044640] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/generic/client-colcon.meta\n'}
+[0.044670] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/dev_ros2_packages.txt\n'}
+[0.044700] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/dev_uros_packages.repos\n'}
+[0.044758] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/zephyr/list_apps.sh\n'}
+[0.044791] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos\n'}
+[0.044821] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg\n'}
+[0.044852] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/create.sh\n'}
+[0.044883] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/configure.sh\n'}
+[0.044912] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/board.repos\n'}
+[0.044942] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/build.sh\n'}
+[0.044972] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/client_uros_packages.repos\n'}
+[0.045001] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/package.xml\n'}
+[0.045031] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/flash.sh\n'}
+[0.045061] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f746zg/client-colcon.meta\n'}
+[0.045090] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze\n'}
+[0.045119] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/create.sh\n'}
+[0.045147] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/configure.sh\n'}
+[0.045175] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/board.repos\n'}
+[0.045245] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/build.sh\n'}
+[0.045277] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/client_uros_packages.repos\n'}
+[0.045308] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/package.xml\n'}
+[0.045390] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/flash.sh\n'}
+[0.045421] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446ze/client-colcon.meta\n'}
+[0.045451] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/dev_ros2_packages.txt\n'}
+[0.045480] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21\n'}
+[0.045512] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/create.sh\n'}
+[0.045542] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/configure.sh\n'}
+[0.045570] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/board.repos\n'}
+[0.045599] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/build.sh\n'}
+[0.045627] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/client_uros_packages.repos\n'}
+[0.045656] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/package.xml\n'}
+[0.045685] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/flash.sh\n'}
+[0.045715] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/crazyflie21/client-colcon.meta\n'}
+[0.045745] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32\n'}
+[0.045774] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/create.sh\n'}
+[0.045803] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/README.md\n'}
+[0.045832] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/configure.sh\n'}
+[0.045862] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/board.repos\n'}
+[0.045890] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/build.sh\n'}
+[0.045919] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/client_uros_packages.repos\n'}
+[0.045948] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/package.xml\n'}
+[0.045978] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/flash.sh\n'}
+[0.046008] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/esp32/client-colcon.meta\n'}
+[0.046037] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407\n'}
+[0.046067] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/create.sh\n'}
+[0.046095] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/configure.sh\n'}
+[0.046125] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/board.repos\n'}
+[0.046154] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/build.sh\n'}
+[0.046184] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/client_uros_packages.repos\n'}
+[0.046213] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/package.xml\n'}
+[0.046243] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/flash.sh\n'}
+[0.046273] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/olimex-stm32-e407/client-colcon.meta\n'}
+[0.046301] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi\n'}
+[0.046330] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/create.sh\n'}
+[0.046358] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/configure.sh\n'}
+[0.046389] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/board.repos\n'}
+[0.046418] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/build.sh\n'}
+[0.046446] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/client_uros_packages.repos\n'}
+[0.046476] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/package.xml\n'}
+[0.046508] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/flash.sh\n'}
+[0.046539] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f767zi/client-colcon.meta\n'}
+[0.046570] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re\n'}
+[0.046599] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/create.sh\n'}
+[0.046628] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/configure.sh\n'}
+[0.046658] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/board.repos\n'}
+[0.046688] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/build.sh\n'}
+[0.046718] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/client_uros_packages.repos\n'}
+[0.046747] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/package.xml\n'}
+[0.046776] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/flash.sh\n'}
+[0.046804] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/nucleo_f446re/client-colcon.meta\n'}
+[0.046835] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/dev_uros_packages.repos\n'}
+[0.046863] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/freertos/list_apps.sh\n'}
+[0.046891] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/utils.sh\n'}
+[0.046920] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/client_ros2_packages.txt\n'}
+[0.046950] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/client_uros_packages.repos\n'}
+[0.046980] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/agent_uros_packages.repos\n'}
+[0.047010] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android\n'}
+[0.047038] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic\n'}
+[0.047067] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/create.sh\n'}
+[0.047095] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/build.sh\n'}
+[0.047122] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/client_uros_packages.repos\n'}
+[0.047151] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/package.xml\n'}
+[0.047179] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/flash.sh\n'}
+[0.047207] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/generic/client-colcon.meta\n'}
+[0.047235] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/dev_ros2_packages.txt\n'}
+[0.047264] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/android/dev_uros_packages.repos\n'}
+[0.047293] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib\n'}
+[0.047322] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic\n'}
+[0.047350] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/create.sh\n'}
+[0.047381] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/demo_toolchain.cmake\n'}
+[0.047413] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/build.sh\n'}
+[0.047440] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/client_uros_packages.repos\n'}
+[0.047470] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/package.xml\n'}
+[0.047499] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/flash.sh\n'}
+[0.047529] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/generic/client-colcon.meta\n'}
+[0.047558] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/dev_ros2_packages.txt\n'}
+[0.047586] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/generate_lib/dev_uros_packages.repos\n'}
+[0.047615] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/agent_ros2_packages.txt\n'}
+[0.047644] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian\n'}
+[0.047673] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic\n'}
+[0.047703] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/create.sh\n'}
+[0.047731] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/configure.sh\n'}
+[0.047760] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/supported_platforms\n'}
+[0.047789] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/build.sh\n'}
+[0.047819] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/client_uros_packages.repos\n'}
+[0.047848] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/flash.sh\n'}
+[0.047878] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/generic/client-colcon.meta\n'}
+[0.047907] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/dev_ros2_packages.txt\n'}
+[0.047936] (micro_ros_setup) StdoutLine: {'line': b'-- Up-to-date: /home/edu43/robot_navigation/colcon_ws/install/micro_ros_setup/./config/raspbian/dev_uros_packages.repos\n'}
+[0.048162] (micro_ros_setup) CommandEnded: {'returncode': 0}
+[0.058634] (micro_ros_setup) JobEnded: {'identifier': 'micro_ros_setup', 'rc': 0}
+[0.058960] (-) EventReactorShutdown: {}

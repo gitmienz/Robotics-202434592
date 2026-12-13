@@ -1,0 +1,32 @@
+[0.517s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/2_srvmsg': AMENT_PREFIX_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/2_srvmsg build --build-base /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build install --record /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data
+[0.690s] running egg_info
+[0.690s] creating ../../build/2_srvmsg/2_srvmsg.egg-info
+[0.702s] writing ../../build/2_srvmsg/2_srvmsg.egg-info/PKG-INFO
+[0.702s] writing dependency_links to ../../build/2_srvmsg/2_srvmsg.egg-info/dependency_links.txt
+[0.702s] writing requirements to ../../build/2_srvmsg/2_srvmsg.egg-info/requires.txt
+[0.702s] writing top-level names to ../../build/2_srvmsg/2_srvmsg.egg-info/top_level.txt
+[0.702s] writing manifest file '../../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+[0.725s] reading manifest file '../../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+[0.726s] writing manifest file '../../build/2_srvmsg/2_srvmsg.egg-info/SOURCES.txt'
+[0.726s] running build
+[0.726s] running build_py
+[0.726s] creating /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build
+[0.726s] creating /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib
+[0.726s] creating /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib/2_srvmsg
+[0.726s] copying 2_srvmsg/__init__.py -> /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib/2_srvmsg
+[0.726s] running install
+[0.730s] running install_lib
+[0.742s] creating /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg
+[0.742s] copying /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build/lib/2_srvmsg/__init__.py -> /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg
+[0.742s] byte-compiling /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg/__init__.py to __init__.cpython-312.pyc
+[0.742s] running install_data
+[0.742s] creating /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index
+[0.742s] creating /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index
+[0.742s] creating /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index/packages
+[0.743s] copying resource/2_srvmsg -> /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/share/ament_index/resource_index/packages
+[0.743s] copying package.xml -> /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/share/2_srvmsg
+[0.743s] running install_egg_info
+[0.755s] Copying ../../build/2_srvmsg/2_srvmsg.egg-info to /home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages/2_srvmsg-0.0.0-py3.12.egg-info
+[0.756s] running install_scripts
+[0.837s] writing list of installed files to '/home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/install.log'
+[0.854s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/2_srvmsg' returned '0': AMENT_PREFIX_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu43/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/2_srvmsg build --build-base /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/build install --record /home/edu43/robot_navigation/colcon_ws/build/2_srvmsg/install.log --install-scripts $base/lib/2_srvmsg --single-version-externally-managed install_data

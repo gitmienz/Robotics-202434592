@@ -31,6 +31,7 @@
 #include "esp_log.h"
 #include "esp_attr.h"
 #include "esp_timer.h"
+#include "esp_wifi.h"
 
 #include "driver/gpio.h"
 #include "driver/uart.h"
@@ -88,8 +89,8 @@ namespace
 
 constexpr char TAG[] = "robot_mcu";
 
-// echo $ROS_DOMAIN_ID 값과 같아야 한다 (비어 있으면 0)
-constexpr size_t ROS_DOMAIN_ID = 0;
+ 
+constexpr size_t ROS_DOMAIN_ID = 6;
 
 
 // =====================================================================
@@ -1009,6 +1010,7 @@ extern "C" void app_main(void)
 
     // 3. WiFi 연결 후 micro-ROS task 시작
     ESP_ERROR_CHECK(uros_network_interface_initialize());
+    ESP_ERROR_CHECK(esp_wifi_set_ps(WIFI_PS_NONE));
 
     xTaskCreatePinnedToCore(
         micro_ros_task,

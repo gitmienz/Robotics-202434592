@@ -1,0 +1,17 @@
+[0.514s] Invoking command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
+[0.687s] running egg_info
+[0.699s] writing ../../build/1_pubsub/1_pubsub.egg-info/PKG-INFO
+[0.699s] writing dependency_links to ../../build/1_pubsub/1_pubsub.egg-info/dependency_links.txt
+[0.699s] writing entry points to ../../build/1_pubsub/1_pubsub.egg-info/entry_points.txt
+[0.699s] writing requirements to ../../build/1_pubsub/1_pubsub.egg-info/requires.txt
+[0.699s] writing top-level names to ../../build/1_pubsub/1_pubsub.egg-info/top_level.txt
+[0.724s] reading manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[0.724s] writing manifest file '../../build/1_pubsub/1_pubsub.egg-info/SOURCES.txt'
+[0.724s] running build
+[0.724s] running build_py
+[0.724s] running install
+[0.729s] running install_lib
+[0.741s] running install_data
+[0.741s] error: can't copy 'launch/my_loaction.launch.py': doesn't exist or not a regular file
+[0.741s] creating /home/edu43/robot_navigation/colcon_ws/install/1_pubsub/share/1_pubsub/launch
+[0.754s] Invoked command in '/home/edu43/robot_navigation/colcon_ws/src/1_pubsub' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu43/robot_navigation/colcon_ws/build/1_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu43/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1_pubsub build --build-base /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/build install --record /home/edu43/robot_navigation/colcon_ws/build/1_pubsub/install.log --install-scripts $base/lib/1_pubsub --single-version-externally-managed install_data
