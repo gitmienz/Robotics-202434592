@@ -1,1 +1,0 @@
-/home/edu43/robot_navigation/colcon_ws/src/micro_ros_setup/scripts/configure_firmware.sh

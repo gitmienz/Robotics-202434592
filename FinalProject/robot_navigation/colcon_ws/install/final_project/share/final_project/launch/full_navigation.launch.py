@@ -1,0 +1,1 @@
+/home/mienz/robot_navigation/colcon_ws/build/final_project/launch/full_navigation.launch.py

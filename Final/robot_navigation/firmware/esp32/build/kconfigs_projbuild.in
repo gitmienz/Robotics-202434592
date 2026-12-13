@@ -1,7 +1,0 @@
-source "/home/edu43/.espressif/v5.5.5/esp-idf/components/bootloader/Kconfig.projbuild"
-source "/home/edu43/.espressif/v5.5.5/esp-idf/components/esp_app_format/Kconfig.projbuild"
-source "/home/edu43/.espressif/v5.5.5/esp-idf/components/esp_rom/Kconfig.projbuild"
-source "/home/edu43/.espressif/v5.5.5/esp-idf/components/esptool_py/Kconfig.projbuild"
-source "/home/edu43/.espressif/v5.5.5/esp-idf/components/partition_table/Kconfig.projbuild"
-source "/home/edu43/robot_navigation/firmware/esp32/main/Kconfig.projbuild"
-source "/home/edu43/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/Kconfig.projbuild"
